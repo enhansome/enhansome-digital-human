@@ -182,7 +182,7 @@
             "open_issues": 0,
             "owner": "RodinHD",
             "repo": "RodinHD",
-            "stars": 219,
+            "stars": 220,
             "topics": [
               "3d-generation",
               "ai",
@@ -481,7 +481,7 @@
             "open_issues": 2,
             "owner": "custom-humans",
             "repo": "editable-humans",
-            "stars": 189,
+            "stars": 188,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -925,7 +925,7 @@
             "open_issues": 69,
             "owner": "GuyTevet",
             "repo": "motion-diffusion-model",
-            "stars": 4159,
+            "stars": 4160,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -1040,7 +1040,7 @@
             "open_issues": 53,
             "owner": "aigc3d",
             "repo": "LHM",
-            "stars": 2709,
+            "stars": 2710,
             "topics": [
               "aicg",
               "aigc",
@@ -2911,7 +2911,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-24T01:25:03Z",
-            "open_issues": 6,
+            "open_issues": 7,
             "owner": "minar09",
             "repo": "awesome-virtual-try-on",
             "stars": 3234,
@@ -3386,7 +3386,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2022-06-13T20:36:21Z",
-                "open_issues": 34,
+                "open_issues": 35,
                 "owner": "zalandoresearch",
                 "repo": "fashion-mnist",
                 "stars": 12906,
@@ -3536,7 +3536,7 @@
             "open_issues": 137,
             "owner": "vchoutas",
             "repo": "smplx",
-            "stars": 2779,
+            "stars": 2782,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -3567,7 +3567,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:27:46.185Z",
+    "last_updated": "2026-11-29T14:29:34.717Z",
     "original_repository_info": {
       "archived": false,
       "description": "Digital Human Resource: 2D/3D/4D Human Modeling, Avatar Generation & Animation, Clothed People Digitalization, Virtual Try-On, etc.",
@@ -3579,7 +3579,7 @@
       "open_issues": 7,
       "owner": "weihaox",
       "repo": "awesome-digital-human",
-      "stars": 2003,
+      "stars": 2004,
       "topics": [
         "avatar",
         "clothed-people-digitalization",
