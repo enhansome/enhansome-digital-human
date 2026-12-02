@@ -19,7 +19,7 @@
             "open_issues": 22,
             "owner": "pengHTYX",
             "repo": "PSHuman",
-            "stars": 470,
+            "stars": 471,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -1164,7 +1164,7 @@
             "open_issues": 3,
             "owner": "tinatiansjz",
             "repo": "hmr-survey",
-            "stars": 360,
+            "stars": 359,
             "topics": [
               "human-mesh-recovery",
               "monocular-motion-capture",
@@ -1694,7 +1694,7 @@
             "open_issues": 52,
             "owner": "YuliangXiu",
             "repo": "ICON",
-            "stars": 1680,
+            "stars": 1678,
             "topics": [
               "3d-reconstruction",
               "animation",
@@ -2010,7 +2010,7 @@
             "open_issues": 11,
             "owner": "bharat-b7",
             "repo": "LoopReg",
-            "stars": 97,
+            "stars": 96,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -2142,7 +2142,7 @@
             "open_issues": 17,
             "owner": "bharat-b7",
             "repo": "IPNet",
-            "stars": 235,
+            "stars": 234,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -2914,7 +2914,7 @@
             "open_issues": 6,
             "owner": "minar09",
             "repo": "awesome-virtual-try-on",
-            "stars": 3234,
+            "stars": 3235,
             "topics": [
               "2d-virtual-try-on",
               "3d-virtual-try-on",
@@ -3274,7 +3274,7 @@
                 "open_issues": 38,
                 "owner": "NVlabs",
                 "repo": "GLAMR",
-                "stars": 394,
+                "stars": 393,
                 "topics": [
                   "3d-reconstruction",
                   "cvpr2022",
@@ -3358,7 +3358,7 @@
                 "open_issues": 3,
                 "owner": "hongfz16",
                 "repo": "HCMoCo",
-                "stars": 125,
+                "stars": 124,
                 "topics": [
                   "human-centric",
                   "pre-training"
@@ -3389,7 +3389,7 @@
                 "open_issues": 35,
                 "owner": "zalandoresearch",
                 "repo": "fashion-mnist",
-                "stars": 12908,
+                "stars": 12910,
                 "topics": [
                   "benchmark",
                   "computer-vision",
@@ -3443,7 +3443,7 @@
                 "open_issues": 3,
                 "owner": "hongfz16",
                 "repo": "HCMoCo",
-                "stars": 125,
+                "stars": 124,
                 "topics": [
                   "human-centric",
                   "pre-training"
@@ -3536,7 +3536,7 @@
             "open_issues": 137,
             "owner": "vchoutas",
             "repo": "smplx",
-            "stars": 2783,
+            "stars": 2782,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -3567,7 +3567,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T17:20:23.509Z",
+    "last_updated": "2026-12-02T00:12:27.902Z",
     "original_repository_info": {
       "archived": false,
       "description": "Digital Human Resource: 2D/3D/4D Human Modeling, Avatar Generation & Animation, Clothed People Digitalization, Virtual Try-On, etc.",
@@ -3579,7 +3579,7 @@
       "open_issues": 7,
       "owner": "weihaox",
       "repo": "awesome-digital-human",
-      "stars": 2004,
+      "stars": 2006,
       "topics": [
         "avatar",
         "clothed-people-digitalization",
