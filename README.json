@@ -1,6 +1,136 @@
 {
   "items": [
     {
+      "description": "Almighty: Single-Image to Rigged 3D VRM Avatar & Game Character Studio. Almighty Team. 2026. [Image to VRM] [Free VRM & VRMA] [API & MCP]\nBrowser studio that converts a single portrait or concept illustration into a rigged humanoid VRM 1.0, VRChat, GLB, or FBX 3D avatar with 52 ARKit facial blendshapes, browser face-tracking preview, and 34 CC0 emotion animations. Includes free zero-upload browser converters (VRM, GLB, FBX, PMX, STL) and a hosted MCP/REST API for coding agents.\nAIVideoChat — Browser Voice-to-Live-Video Interactive AI Avatar Studio. 2026. [Live Studio] [Conversational Avatar]\nReal-time browser WebRTC studio for spoken microphone conversations with 7 lip-synced AI video partners (user webcam stays off by default, zero app download). Lucidpic — AI Person Generator for Consistent Photos and Videos. Lucidpic Team. 2026. [Website]\nAI person generator: describe a person or upload photos to train a custom character model, then generate unlimited realistic images and video clips of the same person with a consistent face and style. Freemium, browser-based.\nSpatialReal — Real-time Lip-Synced Avatar Rendering for Voice AI Agents. SpatialReal Team. 2025. [Website] [Docs] [LiveKit Plugin]\nReal-time lip-synced avatar rendering SDK for voice AI agents. Integrates with LiveKit voice agents via . Sub-1.5s latency, 10-20 KB/s bandwidth (vs 1-2 MB/s for cloud rendering), free avatar library, MIT licensed.\nSelvia AI — Real-time 3D Talking Avatars for Websites and Kiosks. Selvia AI Team. 2026. [JS Quickstart] [React Demo] [Python Quickstart] [MCP Examples]\nZero-dependency WebGL2 character player (~57 KB gzipped, Apache-2.0, 1.7k+ GitHub stars) featuring audio/text lip sync, MediaPipe webcam face tracking, soft-part ear/cheek physics, and to directly drive layered PSD files and Nano Banana 3 layered avatar packages (, LangCore, KomaRig, LobeHub, etc.) in the browser. Ships with 23 starter characters and is integrated by projects including AITuberKit and VTuber Stage. ActLike AI — Put a Person from One Photo into a Short Video or Trend Clip. ActLike AI Team. 2026. [Website] [Trends]\nWeb studio and iPhone app that places a person from a single photo into a short video clip while keeping the original motion, camera movement and audio. Works with preset one-person trend clips or user-uploaded MP4/MOV clips with up to two people; only the user's own photos or people who consented, no public figures.\nTwistavo — Replace 1 to 4 People in a Filmed Clip. AZERIA IT. 2026. [Website]\nAI video studio that replaces 1 to 4 people in a filmed clip and keeps the original sound; paid, one free image.\nTalkPix — Talking-Photo Video API. TalkPix Team. 2026. [Website] [API Docs] [Examples] [MCP Server]\nCommercial REST API and web app that animate a single portrait photo into a lip-synced talking video from a text script or uploaded audio. Async jobs with webhooks, Python and Node clients, and a remote MCP server for use from Claude or ChatGPT.\nAudio-driven talking avatars rendered locally on Android, with streaming generation and an offline voice-recording demo. Also includes a local NVIDIA GPU runtime.\nMeshLite: Real-Time Interactive AI Avatars for Websites and Voice Agents. Toda Labs. 2026. [Website] [Docs] [LiveKit Plugin]\nInteractive AI avatars drawn on the visitor's own device. Integrates with LiveKit voice agents via and with Pipecat bots via . Commercial service with a free plan; the plugins are Apache-2.0.\nMartLLM — Talking-Avatar and Lip-Sync Video Models Behind One API. MartLLM Team. 2026. [Website] [API Docs] [Models] [MCP Server]\nCommercial API marketplace that serves talking-avatar and lip-sync models such as OmniHuman 1.5, Kling AI Avatar Pro, InfiniteTalk, HeyGen Avatar IV and LongCat Avatar 1.6 from one API key: send one face photo and a voice recording to (or a video and a recording for lip sync), billed per started second of the recording. A remote MCP server lets Claude and other MCP clients make the videos.\nModular real-time conversational avatar runtime: LLM-driven emotion choreography, barge-in via cancellation, in-browser WebGL2 green-screen background swap, 6 pluggable ASR/LLM/TTS/lip-sync/knowledge/tool slots. Runs on a laptop without a GPU (mock lip-sync) and switches to MuseTalk 1.5 over WebRTC on GPU. No model weights bundled.\nFastFaceSwap — Real-Time Webcam Face Swap, Restyle and Live Outfit Try-On on Cloud GPUs. FastFaceSwap Team. 2026. [Website] [Desktop App] [Chrome Extension]\nLive video studio that swaps the user's webcam face with a face they have permission to use, restyles the whole frame (anime, 3D, watercolor), or redresses the upper body in a chosen outfit. Rendering runs on remote GPUs over WebRTC, so no local GPU is needed. Works in the browser, as a Chrome extension, or through a Windows 1080p virtual camera with a lip-synced virtual microphone for OBS, Zoom, Discord and Google Meet. Commercial service with paid credits and a 60-second free trial.",
+      "items": [
+        {
+          "node_type": "item",
+          "title": "Real-time 3D avatars that hold voice conversations with visitors, through an API and a hosted MCP server. Replies in under a second, 75 languages, MIT-licensed starter code. gemini-live-lipsync — Zero-Dependency Client-Side Gemini Live Voice-to-Avatar Lip-Sync. Md. Abu Bokkor. 2026. [GitHub",
+          "description": "] [npm] [Live Demo]",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Zero-dependency Gemini Live API PCM16 audio to 3D avatar lip-sync bridge (ARKit/Oculus visemes, TalkingHead & Three.js compatible)",
+            "homepage": "https://abubokkor-cse.github.io/gemini-live-lipsync/examples/livliv-demo.html",
+            "id": 1501531176,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-12-27T04:32:45Z",
+            "open_issues": 0,
+            "owner": "abubokkor-cse",
+            "repo": "gemini-live-lipsync",
+            "stars": 3,
+            "topics": [
+              "arkit",
+              "avatar",
+              "gemini-live",
+              "google-gemini",
+              "lipsync",
+              "threejs",
+              "voice-ai",
+              "vrm",
+              "webgl"
+            ]
+          },
+          "first_seen": "2027-01-02T12:35:48.525Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Zero-dependency browser library (, MIT) that bridges Gemini Live API's native 24 kHz PCM16 audio directly to real-time 60 FPS ARKit/Oculus viseme weights for Three.js, VRM, Ready Player Me, TalkingHead, Live2D, and 2.5D avatars, with built-in gapless Web Audio playback, 16 kHz mic streaming, and instant barge-in. LivLiv Player — Lightweight WebGL2 2.5D Avatar Player for Layered PSD, NB3 Rigs, VRM & PNGTuber. LivLiv Team. 2026. [GitHub",
+          "description": "] [Live Demo] [PSD / Rig Importer] [npm]",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A lightweight 2.5D character player for the web, with lip sync and webcam face tracking.",
+            "homepage": "https://livliv-dev.github.io/player/",
+            "id": 1445112696,
+            "language": "TypeScript",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-25T02:40:20Z",
+            "open_issues": 7,
+            "owner": "livliv-dev",
+            "repo": "player",
+            "stars": 1831,
+            "topics": [
+              "avatar",
+              "character",
+              "face-tracking",
+              "lip-sync",
+              "pngtuber",
+              "vrm",
+              "vtuber",
+              "webgl2"
+            ]
+          },
+          "first_seen": "2027-01-02T12:35:48.525Z"
+        },
+        {
+          "node_type": "item",
+          "title": "NanoAvatar: Real-Time Talking Avatars on Android. wpydcr.",
+          "description": "2026. [Code] [Models] [Demo] [Android APK]",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "An on-device model for real-time HD avatars. Runs smoothly even on a smartphone from 2021. No cloud GPU required.",
+            "homepage": "https://github.com/wpydcr/NanoAvatar/releases/latest",
+            "id": 1517281188,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-30T00:11:00Z",
+            "open_issues": 0,
+            "owner": "wpydcr",
+            "repo": "NanoAvatar",
+            "stars": 3,
+            "topics": []
+          },
+          "first_seen": "2027-01-02T12:35:48.525Z"
+        },
+        {
+          "node_type": "item",
+          "title": "TalkAlive — Apache-2.0 Real-Time Interactive Digital Human Runtime (WebRTC Lip-Sync, Browser Live Demo). 2026. [Code",
+          "description": "] [Live Demo]",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Apache-2.0 WebRTC digital human runtime: MuseTalk 1.5 @ 29.6 FPS w/ 27B LLM (RTX 4090), 6ms turn_id barge-in, WebGL2 chroma key & Studio",
+            "homepage": "https://dingguoliang8-eng.github.io/TalkAlive/",
+            "id": 1475108317,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2027-01-02T08:36:55Z",
+            "open_issues": 0,
+            "owner": "dingguoliang8-eng",
+            "repo": "TalkAlive",
+            "stars": 24,
+            "topics": [
+              "ai-agents",
+              "ai-avatar",
+              "avatar-generation",
+              "digital-human",
+              "emotion-driven",
+              "fastapi",
+              "interactive-avatar",
+              "lip-sync",
+              "llm",
+              "musetalk",
+              "opensource",
+              "python",
+              "realtime",
+              "self-hosted",
+              "talking-avatar",
+              "talking-head",
+              "tts",
+              "virtual-human",
+              "wav2lip",
+              "webrtc"
+            ]
+          },
+          "first_seen": "2027-01-02T12:35:48.525Z"
+        }
+      ],
+      "title": "Industry Demo or Product"
+    },
+    {
       "description": "Generative Human Geometry Distribution. Xiangjun Tang, Biao Zhang, Peter Wonka. arxiv 2025. [PDF]\nWildAvatar: Learning In-the-wild 3D Avatars from the Web. Zihao Huang, Shoukang Hu, Guangcong Wang, Tianqi Liu, Yuhang Zang, Zhiguo Cao, Wei Li, Ziwei Liu. CVPR 2025. [PDF] [Project]\nAniGS: Animatable Gaussian Avatar from a Single Image with Inconsistent Gaussian Reconstruction Lingteng Qiu, Shenhao Zhu, Qi Zuo, Xiaodong Gu, Yuan Dong, Junfei Zhang, Chao Xu, Zhe Li, Weihao Yuan, Liefeng Bo, Guanying Chen, Zilong Dong. CVPR 2025. [Project page] [Paper]\nDeClotH: Decomposable 3D Cloth and Human Body Reconstruction from a Single Image Hyeongjin Nam, Donghwan Kim, Jeongtaek Oh, Kyoung Mu Lee CVPR 2025. [Page] [Paper]\nSimAvatar: Simulation-Ready Clothed Gaussian Avatars from Text. Xueting Li, Ye Yuan, Shalini De Mello, Miles Macklin, Jonathan Leaf, Gilles Daviet, Jan Kautz, Umar Iqbal. CVPR 2025. [PDF] [Project]\nDisco4D: Disentangled 4D Human Generation and Animation from a Single Image. Hui En Pang, Shuai Liu, Zhongang Cai, Lei Yang, Tianwei Zhang, Ziwei Liu. CVPR 2025. [PDF] [Project]\nDrivable 3D Gaussian Avatars. Wojciech Zielonka, Timur Bagautdinov, Shunsuke Saito, Michael Zollhöfer, Justus Thies, Javier Romero. 3DV 2025. [PDF] [Project]\nTexVocab: Texture Vocabulary-conditioned Human Avatars. Yuxiao Liu, Zhe Li, Yebin Liu, Haoqian Wang. CVPR 2024. [PDF] [Project]\nHumanGaussian: Text-Driven 3D Human Generation with Gaussian Splatting. Xian Liu, Xiaohang Zhan, Jiaxiang Tang, Ying Shan, Gang Zeng, Dahua Lin, Xihui Liu, Ziwei Liu. CVPR 2024. [PDF] [Project]\nDreamAvatar: Text-and-Shape Guided 3D Human Avatar Generation via Diffusion Models. Yukang Cao, Yan-Pei Cao, Kai Han, Ying Shan, Kwan-Yee K. Wong. CVPR 2024. [PDF] [Project] [Code]\nSCULPT: Shape-Conditioned Unpaired Learning of Pose-dependent Clothed and Textured Human Meshes. Soubhik Sanyal, Partha Ghosh, Jinlong Yang, Michael J. Black, Justus Thies, Timo Bolkart. CVPR 2024. [PDF] [Project]\n3DGS-Avatar: Animatable Avatars via Deformable 3D Gaussian Splatting. Zhiyin Qian, Shaofei Wang, Marko Mihajlovic, Andreas Geiger, Siyu Tang. CVPR 2024. [PDF] [Project]\nEmotional Speech-driven 3D Body Animation Via Disentangled Latent Diffusion. Kiran Chhatre, Radek Daněček, Nikos Athanasiou, Giorgio Becherini, Christopher Peters, Michael J. Black, Timo Bolkart. CVPR 2024. [PDF]\nFlashAvatar: High-Fidelity Digital Avatar Rendering at 300FPS. Jun Xiang, Xuan Gao, Yudong Guo, Juyong Zhang. CVPR 2024. [PDF] [Project]\nEfficient 3D Articulated Human Generation with Layered Surface Volumes. Yinghao Xu, Wang Yifan, Alexander W. Bergman, Menglei Chai, Bolei Zhou, Gordon Wetzstein. 3DV 2024. [PDF] [Project]\nTECA: Text-Guided Generation and Editing of Compositional 3D Avatars. Hao Zhang, Yao Feng, Peter Kulits, Yandong Wen, Justus Thies, Michael J. Black. 3DV 2024. [PDF] [Project]\nFLARE: Fast Learning of Animatable and Relightable Mesh Avatars. Shrisha Bharadwaj, Yufeng Zheng, Otmar Hilliges, Michael J. Black, Victoria Fernandez-Abrevaya. SIGGRAPH Asia 2023. [PDF]\nSingle-Shot Implicit Morphable Faces with Consistent Texture Parameterization. Connor Z. Lin, Koki Nagano, Jan Kautz, Eric R. Chan, Umar Iqbal, Leonidas Guibas, Gordon Wetzstein, Sameh Khamis. SIGGRAPH 2023. [PDF] [Project]\nDELIFFAS: Deformable Light Fields for Fast Avatar Synthesis. Youngjoong Kwon, Lingjie Liu, Henry Fuchs, Marc Habermann, Christian Theobalt. NeurIPS 2023. [PDF]\nDreamHuman: Animatable 3D Avatars from Text. Nikos Kolotouros, Thiemo Alldieck, Andrei Zanfir, Eduard Gabriel Bazavan, Mihai Fieraru, Cristian Sminchisescu. NeurIPS 2023. [PDF] [Project] [Avatar Gallery]\nGETAvatar: Generative Textured Meshes for Animatable Human Avatars. Xuanmeng Zhang, Jianfeng Zhang, Rohan Chacko, Hongyi Xu, Guoxian Song, Yi Yang, Jiashi Feng. ICCV 2023. [PDF] [Project]\nPersonNeRF: Personalized Reconstruction from Photo Collections. Chung-Yi Weng, Pratul P. Srinivasan, Brian Curless, Ira Kemelmacher-Shlizerman. CVPR 2023. [PDF] [Project]",
       "items": [
         {
@@ -19,7 +149,7 @@
             "open_issues": 22,
             "owner": "pengHTYX",
             "repo": "PSHuman",
-            "stars": 471,
+            "stars": 473,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -40,7 +170,7 @@
             "open_issues": 14,
             "owner": "facebookresearch",
             "repo": "pippo",
-            "stars": 654,
+            "stars": 655,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -157,7 +287,7 @@
             "id": 865104344,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2025-02-13T03:54:53Z",
+            "last_commit": "2026-12-14T09:52:51Z",
             "open_issues": 5,
             "owner": "jefftan969",
             "repo": "dressrecon",
@@ -182,7 +312,7 @@
             "open_issues": 0,
             "owner": "RodinHD",
             "repo": "RodinHD",
-            "stars": 220,
+            "stars": 222,
             "topics": [
               "3d-generation",
               "ai",
@@ -208,7 +338,7 @@
             "open_issues": 36,
             "owner": "lizhe00",
             "repo": "AnimatableGaussians",
-            "stars": 1104,
+            "stars": 1103,
             "topics": [
               "3d-gaussian-splatting",
               "3d-human",
@@ -276,7 +406,7 @@
             "open_issues": 2,
             "owner": "skhu101",
             "repo": "GauHuman",
-            "stars": 425,
+            "stars": 426,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -292,12 +422,12 @@
             "homepage": null,
             "id": 765091443,
             "language": "Jupyter Notebook",
-            "license": "Apache-2.0",
-            "last_commit": "2024-12-30T11:29:38Z",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-26T05:18:04Z",
             "open_issues": 0,
             "owner": "snuvclab",
-            "repo": "pegasus",
-            "stars": 60,
+            "repo": "PEGASUS",
+            "stars": 61,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -318,7 +448,7 @@
             "open_issues": 6,
             "owner": "TingtingLiao",
             "repo": "TADA",
-            "stars": 312,
+            "stars": 311,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -665,7 +795,7 @@
             "open_issues": 25,
             "owner": "MrTornado24",
             "repo": "Next3D",
-            "stars": 503,
+            "stars": 502,
             "topics": [
               "3d-aware-image-synthesis",
               "gan",
@@ -764,7 +894,7 @@
             "open_issues": 1,
             "owner": "lattas",
             "repo": "AvatarMe",
-            "stars": 175,
+            "stars": 176,
             "topics": [
               "3d-face-reconstruction",
               "cvpr2020",
@@ -792,7 +922,7 @@
             "open_issues": 1,
             "owner": "lattas",
             "repo": "AvatarMe",
-            "stars": 175,
+            "stars": 176,
             "topics": [
               "3d-face-reconstruction",
               "cvpr2020",
@@ -826,7 +956,7 @@
             "open_issues": 29,
             "owner": "MotrixLab",
             "repo": "MotionDiffuse",
-            "stars": 987,
+            "stars": 986,
             "topics": [
               "3d-generation",
               "diffusion-model",
@@ -852,7 +982,7 @@
             "open_issues": 3,
             "owner": "Mathux",
             "repo": "TMR",
-            "stars": 319,
+            "stars": 321,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -873,7 +1003,7 @@
             "open_issues": 3,
             "owner": "atnikos",
             "repo": "sinc",
-            "stars": 102,
+            "stars": 103,
             "topics": [
               "motion-control",
               "motion-generation"
@@ -897,7 +1027,7 @@
             "open_issues": 17,
             "owner": "synthesiaresearch",
             "repo": "humanrf",
-            "stars": 497,
+            "stars": 498,
             "topics": [
               "3d-reconstruction",
               "computer-graphics",
@@ -925,7 +1055,7 @@
             "open_issues": 69,
             "owner": "GuyTevet",
             "repo": "motion-diffusion-model",
-            "stars": 4160,
+            "stars": 4231,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -967,7 +1097,7 @@
             "open_issues": 4,
             "owner": "Mathux",
             "repo": "TEMOS",
-            "stars": 457,
+            "stars": 458,
             "topics": [
               "human-motion",
               "motion-generation",
@@ -992,7 +1122,7 @@
             "open_issues": 2,
             "owner": "atnikos",
             "repo": "teach",
-            "stars": 402,
+            "stars": 401,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -1037,10 +1167,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-03-17T05:17:23Z",
-            "open_issues": 53,
+            "open_issues": 52,
             "owner": "aigc3d",
             "repo": "LHM",
-            "stars": 2711,
+            "stars": 2728,
             "topics": [
               "aicg",
               "aigc",
@@ -1065,7 +1195,7 @@
             "open_issues": 1,
             "owner": "boqian-li",
             "repo": "ETCH",
-            "stars": 148,
+            "stars": 150,
             "topics": [
               "3d-garment",
               "3d-human-shape-and-pose-estimation",
@@ -1139,11 +1269,11 @@
             "id": 726480557,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2024-03-26T12:20:47Z",
+            "last_commit": "2026-12-11T02:53:33Z",
             "open_issues": 55,
             "owner": "aipixel",
             "repo": "GaussianAvatar",
-            "stars": 609,
+            "stars": 611,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -1210,7 +1340,7 @@
             "open_issues": 17,
             "owner": "synthesiaresearch",
             "repo": "humanrf",
-            "stars": 497,
+            "stars": 498,
             "topics": [
               "3d-reconstruction",
               "computer-graphics",
@@ -1329,7 +1459,7 @@
             "open_issues": 11,
             "owner": "SangHunHan92",
             "repo": "2K2K",
-            "stars": 265,
+            "stars": 267,
             "topics": [
               "3d-reconstruction",
               "cvpr2023",
@@ -1354,7 +1484,7 @@
             "open_issues": 41,
             "owner": "YuliangXiu",
             "repo": "ECON",
-            "stars": 1216,
+            "stars": 1230,
             "topics": [
               "3d-reconstruction",
               "avatar-generator",
@@ -1388,7 +1518,7 @@
             "open_issues": 7,
             "owner": "Skype-line",
             "repo": "X-Avatar",
-            "stars": 418,
+            "stars": 417,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -1409,7 +1539,7 @@
             "open_issues": 13,
             "owner": "tijiang13",
             "repo": "InstantAvatar",
-            "stars": 430,
+            "stars": 431,
             "topics": [
               "3d-human-reconstruction"
             ]
@@ -1432,7 +1562,7 @@
             "open_issues": 1,
             "owner": "fengq1a0",
             "repo": "FOF",
-            "stars": 103,
+            "stars": 104,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -1523,7 +1653,7 @@
             "open_issues": 55,
             "owner": "apple-aiml-research",
             "repo": "ml-neuman",
-            "stars": 1285,
+            "stars": 1283,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -1586,7 +1716,7 @@
             "open_issues": 4,
             "owner": "hygenie1228",
             "repo": "ClothWild_RELEASE",
-            "stars": 203,
+            "stars": 202,
             "topics": [
               "3d-clothed-human-reconstruction",
               "cloth-reconstruction"
@@ -1694,7 +1824,7 @@
             "open_issues": 52,
             "owner": "YuliangXiu",
             "repo": "ICON",
-            "stars": 1678,
+            "stars": 1684,
             "topics": [
               "3d-reconstruction",
               "animation",
@@ -1757,7 +1887,7 @@
             "open_issues": 4,
             "owner": "xuxy09",
             "repo": "RSC-Net",
-            "stars": 54,
+            "stars": 53,
             "topics": [
               "3d",
               "3d-human-mesh",
@@ -1870,7 +2000,7 @@
             "open_issues": 3,
             "owner": "xuchen-ethz",
             "repo": "snarf",
-            "stars": 297,
+            "stars": 298,
             "topics": [
               "3d",
               "3d-vision",
@@ -1926,7 +2056,7 @@
             "open_issues": 6,
             "owner": "zju3dv",
             "repo": "animatable_nerf",
-            "stars": 525,
+            "stars": 526,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -1968,7 +2098,7 @@
             "open_issues": 7,
             "owner": "CrisHY1995",
             "repo": "StereoPIFu_Code",
-            "stars": 103,
+            "stars": 104,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -2052,7 +2182,7 @@
             "open_issues": 13,
             "owner": "Project-Splinter",
             "repo": "MonoPort",
-            "stars": 578,
+            "stars": 576,
             "topics": [
               "3d-reconstruction",
               "3d-vision",
@@ -2094,7 +2224,7 @@
             "open_issues": 51,
             "owner": "mks0601",
             "repo": "I2L-MeshNet_RELEASE",
-            "stars": 738,
+            "stars": 739,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -2256,7 +2386,7 @@
             "open_issues": 99,
             "owner": "facebookresearch",
             "repo": "pifuhd",
-            "stars": 9712,
+            "stars": 9710,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -2277,7 +2407,7 @@
             "open_issues": 2,
             "owner": "AljazBozic",
             "repo": "DeepDeform",
-            "stars": 188,
+            "stars": 190,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -2340,7 +2470,7 @@
             "open_issues": 60,
             "owner": "shunsukesaito",
             "repo": "PIFu",
-            "stars": 1823,
+            "stars": 1822,
             "topics": [
               "3d-printing",
               "3d-reconstruction",
@@ -2483,7 +2613,7 @@
             "open_issues": 3,
             "owner": "eth-ait",
             "repo": "4d-dress",
-            "stars": 144,
+            "stars": 146,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -2531,7 +2661,7 @@
             "open_issues": 16,
             "owner": "Dolorousrtur",
             "repo": "HOOD",
-            "stars": 208,
+            "stars": 212,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -2573,7 +2703,7 @@
             "open_issues": 8,
             "owner": "omegaiota",
             "repo": "DiffCloth",
-            "stars": 437,
+            "stars": 439,
             "topics": [
               "cloth-simulation",
               "differentiable",
@@ -2607,7 +2737,7 @@
             "open_issues": 4,
             "owner": "isantesteban",
             "repo": "snug",
-            "stars": 205,
+            "stars": 206,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -2700,8 +2830,46 @@
       "title": "Cloth Modelling, Draping, Simulation, and Dressing"
     },
     {
-      "description": "FaceShot: Bring Any Character into Life. Junyao Gao, Yanan Sun, Fei Shen, Xin Jiang, Zhening Xing, Kai Chen, Cairong Zhao. ICLR 2025. [PDF] [Project]\nGaussian Shell Maps for Efficient 3D Human Generation. Rameen Abdal, Wang Yifan, Zifan Shi, Yinghao Xu, Ryan Po, Zhengfei Kuang, Qifeng Chen, Dit-Yan Yeung, Gordon Wetzstein. CVPR 2024. [PDF] [Project]\nHyperHuman: Hyper-Realistic Human Generation with Latent Structural Diffusion. Xian Liu, Jian Ren, Aliaksandr Siarohin, Ivan Skorokhodov, Yanyu Li, Dahua Lin, Xihui Liu, Ziwei Liu, Sergey Tulyakov. ICLR 2024. [PDF] [Project]\nVeRi3D: Generative Vertex-based Radiance Fields for 3D Controllable Human Image Synthesis. Xinya Chen, Jiaxin Huang, Yanrui Bin, Lu Yu, Yiyi Liao. ICCV 2023. [PDF]\nText-guided 3D Human Generation from 2D Collections. Tsu-Jui Fu, Wenhan Xiong, Yixin Nie, Jingyu Liu, Barlas Oğuz, William Yang Wang. EMNLP 2023 (Findings). [PDF] [Project]\nCross Attention Based Style Distribution for Controllable Person Image Synthesis. Xinyue Zhou, Mingyu Yin, Xinyuan Chen, Li Sun, Changxin Gao, Qingli Li. ECCV 2022. [PDF]\nStyleGAN-Human: A Data-Centric Odyssey of Human Generation. Jianglin Fu, Shikai Li, Yuming Jiang, Kwan-Yee Lin, Chen Qian, Chen Change Loy, Wayne Wu, Ziwei Liu. ECCV 2022. [PDF] [Code] [Project] [Colab Demo] [Hugging Face Demo]\nSelf-Supervised Correlation Mining Network for Person Image Generation. Zijian Wang, Xingqun Qi, Kun Yuan, Muyi Sun. CVPR 2022. [PDF]\nBodyGAN: General-Purpose Controllable Neural Human Body Generation. Chaojie Yang, Hanhui Li, Shengjie Wu, Shengkai Zhang, Haonan Yan, Nianhong Jiao, Jie Tang, Runnan Zhou, Xiaodan Liang, Tianxiang Zheng. CVPR 2022. [PDF]\nInsetGAN for Full-Body Image Generation. Anna Frühstück, Krishna Kumar Singh, Eli Shechtman, Niloy J. Mitra, Peter Wonka, Jingwan Lu. CVPR 2022. [PDF] [Project]\nExploring Dual-task Correlation for Pose Guided Person Image Generation. Pengze Zhang, Lingxiao Yang, Jianhuang Lai, Xiaohua Xie. CVPR 2022. [PDF]\nStructure-Transformed Texture-Enhanced Network for Person Image Synthesis. Munan Xu, Yuanqi Chen, Shan Liu, Thomas H. Li, Ge Li. ICCV 2021. [PDF]",
+      "description": "PVSync: A Unified Lip-Sync Expert for Timing and Articulation. Kevin Stephen, Varun Menon, Timo Mertens, Nikita Drobyshev. arXiv 2026. [PDF]\nFaceShot: Bring Any Character into Life. Junyao Gao, Yanan Sun, Fei Shen, Xin Jiang, Zhening Xing, Kai Chen, Cairong Zhao. ICLR 2025. [PDF] [Project]\nGaussian Shell Maps for Efficient 3D Human Generation. Rameen Abdal, Wang Yifan, Zifan Shi, Yinghao Xu, Ryan Po, Zhengfei Kuang, Qifeng Chen, Dit-Yan Yeung, Gordon Wetzstein. CVPR 2024. [PDF] [Project]\nHyperHuman: Hyper-Realistic Human Generation with Latent Structural Diffusion. Xian Liu, Jian Ren, Aliaksandr Siarohin, Ivan Skorokhodov, Yanyu Li, Dahua Lin, Xihui Liu, Ziwei Liu, Sergey Tulyakov. ICLR 2024. [PDF] [Project]\nVeRi3D: Generative Vertex-based Radiance Fields for 3D Controllable Human Image Synthesis. Xinya Chen, Jiaxin Huang, Yanrui Bin, Lu Yu, Yiyi Liao. ICCV 2023. [PDF]\nText-guided 3D Human Generation from 2D Collections. Tsu-Jui Fu, Wenhan Xiong, Yixin Nie, Jingyu Liu, Barlas Oğuz, William Yang Wang. EMNLP 2023 (Findings). [PDF] [Project]\nCross Attention Based Style Distribution for Controllable Person Image Synthesis. Xinyue Zhou, Mingyu Yin, Xinyuan Chen, Li Sun, Changxin Gao, Qingli Li. ECCV 2022. [PDF]\nStyleGAN-Human: A Data-Centric Odyssey of Human Generation. Jianglin Fu, Shikai Li, Yuming Jiang, Kwan-Yee Lin, Chen Qian, Chen Change Loy, Wayne Wu, Ziwei Liu. ECCV 2022. [PDF] [Code] [Project] [Colab Demo] [Hugging Face Demo]\nSelf-Supervised Correlation Mining Network for Person Image Generation. Zijian Wang, Xingqun Qi, Kun Yuan, Muyi Sun. CVPR 2022. [PDF]\nBodyGAN: General-Purpose Controllable Neural Human Body Generation. Chaojie Yang, Hanhui Li, Shengjie Wu, Shengkai Zhang, Haonan Yan, Nianhong Jiao, Jie Tang, Runnan Zhou, Xiaodan Liang, Tianxiang Zheng. CVPR 2022. [PDF]\nInsetGAN for Full-Body Image Generation. Anna Frühstück, Krishna Kumar Singh, Eli Shechtman, Niloy J. Mitra, Peter Wonka, Jingwan Lu. CVPR 2022. [PDF] [Project]\nExploring Dual-task Correlation for Pose Guided Person Image Generation. Pengze Zhang, Lingxiao Yang, Jianhuang Lai, Xiaohua Xie. CVPR 2022. [PDF]\nStructure-Transformed Texture-Enhanced Network for Person Image Synthesis. Munan Xu, Yuanqi Chen, Shan Liu, Thomas H. Li, Ge Li. ICCV 2021. [PDF]",
       "items": [
+        {
+          "node_type": "item",
+          "title": "HairPort: In-context 3D-aware Hair Import and Transfer for Images. Alireza Heidari, Amir Alimohammadi, Ali Mahdavi-Amiri. SIGGRAPH 2026. [PDF",
+          "description": "] [Project] [Code] [Data]",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🔥 (SIGGRAPH 2026) 3D-aware hairstyle transfer for images: in-context bald conversion, pose-aligned hair import, and identity-preserving synthesis.",
+            "homepage": "https://deepmancer.github.io/HairPort/",
+            "id": 1142042671,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2026-07-17T19:50:44Z",
+            "open_issues": 3,
+            "owner": "deepmancer",
+            "repo": "HairPort",
+            "stars": 46,
+            "topics": [
+              "3d-reconstruction",
+              "blender",
+              "computer-graphics",
+              "computer-vision",
+              "diffusion-models",
+              "flux",
+              "generative-ai",
+              "hair-segmentation",
+              "hairstyle",
+              "huggingface",
+              "image-editing",
+              "image-synthesis",
+              "lora",
+              "pytorch",
+              "research-paper",
+              "siggraph"
+            ]
+          },
+          "first_seen": "2027-01-02T12:35:48.525Z"
+        },
         {
           "node_type": "item",
           "title": "UnitedHuman: Harnessing Multi-Source Data for High-Resolution Human Generation. Jianglin Fu, Shikai Li, Yuming Jiang, Kwan-Yee Lin, Wayne Wu, Ziwei Liu. ICCV 2023. [PDF",
@@ -2718,7 +2886,7 @@
             "open_issues": 2,
             "owner": "UnitedHuman",
             "repo": "UnitedHuman",
-            "stars": 86,
+            "stars": 85,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -2739,7 +2907,7 @@
             "open_issues": 1,
             "owner": "yumingj",
             "repo": "Text2Performer",
-            "stars": 325,
+            "stars": 323,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -2760,7 +2928,7 @@
             "open_issues": 9,
             "owner": "yumingj",
             "repo": "Text2Human",
-            "stars": 842,
+            "stars": 841,
             "topics": [
               "siggraph2022"
             ]
@@ -2783,7 +2951,7 @@
             "open_issues": 12,
             "owner": "RenYurui",
             "repo": "Neural-Texture-Extraction-Distribution",
-            "stars": 218,
+            "stars": 217,
             "topics": [
               "deep-learning",
               "person-image-generation",
@@ -2910,11 +3078,11 @@
             "id": 273734636,
             "language": null,
             "license": null,
-            "last_commit": "2026-12-02T21:36:55Z",
+            "last_commit": "2026-12-30T20:04:33Z",
             "open_issues": 6,
             "owner": "minar09",
             "repo": "awesome-virtual-try-on",
-            "stars": 3236,
+            "stars": 3242,
             "topics": [
               "2d-virtual-try-on",
               "3d-virtual-try-on",
@@ -2983,7 +3151,7 @@
             "open_issues": 5,
             "owner": "Amazingren",
             "repo": "CIT",
-            "stars": 54,
+            "stars": 53,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -3025,7 +3193,7 @@
             "open_issues": 3,
             "owner": "Charmve",
             "repo": "VOGUE-Try-On",
-            "stars": 97,
+            "stars": 96,
             "topics": [
               "charmve",
               "csail",
@@ -3078,7 +3246,7 @@
             "open_issues": 9,
             "owner": "ChongjianGE",
             "repo": "DCTON",
-            "stars": 103,
+            "stars": 102,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -3099,7 +3267,7 @@
             "open_issues": 63,
             "owner": "geyuying",
             "repo": "PF-AFN",
-            "stars": 558,
+            "stars": 557,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -3223,7 +3391,7 @@
             "open_issues": 6,
             "owner": "JianqiangRen",
             "repo": "FlowBasedBodyReshaping",
-            "stars": 184,
+            "stars": 183,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -3274,7 +3442,7 @@
                 "open_issues": 38,
                 "owner": "NVlabs",
                 "repo": "GLAMR",
-                "stars": 393,
+                "stars": 396,
                 "topics": [
                   "3d-reconstruction",
                   "cvpr2022",
@@ -3302,7 +3470,7 @@
                 "open_issues": 41,
                 "owner": "muelea",
                 "repo": "shapy",
-                "stars": 391,
+                "stars": 395,
                 "topics": [
                   "3d-human",
                   "human-pose-estimation",
@@ -3330,7 +3498,7 @@
                 "open_issues": 0,
                 "owner": "naver",
                 "repo": "posescript",
-                "stars": 215,
+                "stars": 216,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:40:09.746Z"
@@ -3389,7 +3557,7 @@
                 "open_issues": 35,
                 "owner": "zalandoresearch",
                 "repo": "fashion-mnist",
-                "stars": 12910,
+                "stars": 12925,
                 "topics": [
                   "benchmark",
                   "computer-vision",
@@ -3422,7 +3590,7 @@
                 "open_issues": 60,
                 "owner": "switchablenorms",
                 "repo": "DeepFashion2",
-                "stars": 2651,
+                "stars": 2656,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:40:09.746Z"
@@ -3478,7 +3646,7 @@
             "open_issues": 16,
             "owner": "IHe-KaiI",
             "repo": "DressCode",
-            "stars": 301,
+            "stars": 304,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -3499,7 +3667,7 @@
             "open_issues": 2,
             "owner": "boqian-li",
             "repo": "GarmentDreamer",
-            "stars": 66,
+            "stars": 68,
             "topics": [
               "3dv2025",
               "aigc",
@@ -3533,10 +3701,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2024-08-12T05:09:47Z",
-            "open_issues": 137,
+            "open_issues": 136,
             "owner": "vchoutas",
             "repo": "smplx",
-            "stars": 2785,
+            "stars": 2809,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -3557,7 +3725,7 @@
             "open_issues": 9,
             "owner": "ZhengZerong",
             "repo": "DeepHuman",
-            "stars": 427,
+            "stars": 426,
             "topics": []
           },
           "first_seen": "2026-08-28T17:40:09.746Z"
@@ -3567,7 +3735,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T05:29:11.275Z",
+    "last_updated": "2027-01-02T12:35:48.525Z",
     "original_repository_info": {
       "archived": false,
       "description": "Digital Human Resource: 2D/3D/4D Human Modeling, Avatar Generation & Animation, Clothed People Digitalization, Virtual Try-On, etc.",
@@ -3575,11 +3743,11 @@
       "id": 366965099,
       "language": null,
       "license": "MIT",
-      "last_commit": "2026-04-18T02:42:41Z",
-      "open_issues": 7,
+      "last_commit": "2026-12-31T14:10:16Z",
+      "open_issues": 1,
       "owner": "weihaox",
       "repo": "awesome-digital-human",
-      "stars": 2006,
+      "stars": 2017,
       "topics": [
         "avatar",
         "clothed-people-digitalization",
@@ -3587,7 +3755,7 @@
         "virtual-try-on"
       ]
     },
-    "original_repository_sha": "5583c02aa1be39e592bc8168bdf3a3e86efc649f",
+    "original_repository_sha": "5a304f984a4b8e4b88a3dc7efef6583aeebc66a8",
     "enhanced_repository": "enhansome/enhansome-digital-human",
     "enhanced_repository_description": null,
     "title": "Awesome Digital Human with stars"

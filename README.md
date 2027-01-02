@@ -40,11 +40,89 @@ Conference or Journal Year. [[PDF](link)] [[Project](link)] [[Code](link)] [[Dat
 
 ## Industry Demo or Product
 
+**Almighty: Single-Image to Rigged 3D VRM Avatar & Game Character Studio.**<br>
+*Almighty Team.*<br>
+2026\. \[[Image to VRM](https://almighty.you/image-to-vrm)] \[[Free VRM & VRMA](https://almighty.you/free-vrm-models)] \[[API & MCP](https://almighty.you/mcp)]
+
+Browser studio that converts a single portrait or concept illustration into a rigged humanoid VRM 1.0, VRChat, GLB, or FBX 3D avatar with 52 ARKit facial blendshapes, browser face-tracking preview, and 34 CC0 `.vrma` emotion animations. Includes free zero-upload browser converters (VRM, GLB, FBX, PMX, STL) and a hosted MCP/REST API for coding agents.
+
+**AIVideoChat — Browser Voice-to-Live-Video Interactive AI Avatar Studio.**<br>
+2026\. \[[Live Studio](https://aivideochat.im/interactive-ai-avatar)] \[[Conversational Avatar](https://aivideochat.im/conversational-ai-avatar)]
+
+Real-time browser WebRTC studio for spoken microphone conversations with 7 lip-synced AI video partners (user webcam stays off by default, zero app download).
+**Lucidpic — AI Person Generator for Consistent Photos and Videos.**<br>
+*Lucidpic Team.*<br>
+2026\. \[[Website](https://lucidpic.com/)]
+
+AI person generator: describe a person or upload photos to train a custom character model, then generate unlimited realistic images and video clips of the same person with a consistent face and style. Freemium, browser-based.
+
 **SpatialReal — Real-time Lip-Synced Avatar Rendering for Voice AI Agents.**<br>
 *SpatialReal Team.*<br>
 2025\. \[[Website](https://spatialreal.ai/)] \[[Docs](https://docs.spatialreal.ai/overview/introduction)] \[[LiveKit Plugin](https://github.com/spatialwalk/livekit-plugins-spatialreal) ⚠️ Archived]
 
 Real-time lip-synced avatar rendering SDK for voice AI agents. Integrates with LiveKit voice agents via `pip install livekit-plugins-spatialreal`. Sub-1.5s latency, 10-20 KB/s bandwidth (vs 1-2 MB/s for cloud rendering), free avatar library, MIT licensed.
+
+**Selvia AI — Real-time 3D Talking Avatars for Websites and Kiosks.**<br>
+*Selvia AI Team.*<br>
+2026\. \[[JS Quickstart](https://github.com/selvia-ai/selvia-ai-js-quickstart) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-18] \[[React Demo](https://github.com/selvia-ai/selvia-ai-react-demo) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-18] \[[Python Quickstart](https://github.com/selvia-ai/selvia-ai-python-quickstart) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-12-18] \[[MCP Examples](https://github.com/selvia-ai/selvia-ai-mcp-examples) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-12-26]
+
+Real-time 3D avatars that hold voice conversations with visitors, through an API and a hosted MCP server. Replies in under a second, 75 languages, MIT-licensed starter code.
+**gemini-live-lipsync — Zero-Dependency Client-Side Gemini Live Voice-to-Avatar Lip-Sync.**<br>
+*Md. Abu Bokkor.*<br>
+2026\. \[[GitHub](https://github.com/abubokkor-cse/gemini-live-lipsync) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-27] \[[npm](https://www.npmjs.com/package/gemini-live-lipsync)] \[[Live Demo](https://abubokkor-cse.github.io/gemini-live-lipsync/examples/livliv-demo.html)]
+
+Zero-dependency browser library (`npm install gemini-live-lipsync`, MIT) that bridges Gemini Live API's native 24 kHz PCM16 audio directly to real-time 60 FPS ARKit/Oculus viseme weights for Three.js, VRM, Ready Player Me, TalkingHead, Live2D, and 2.5D avatars, with built-in gapless Web Audio playback, 16 kHz mic streaming, and instant barge-in.
+**LivLiv Player — Lightweight WebGL2 2.5D Avatar Player for Layered PSD, NB3 Rigs, VRM & PNGTuber.**<br>
+*LivLiv Team.*<br>
+2026\. \[[GitHub](https://github.com/livliv-dev/player) ⭐ 1,831 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-25] \[[Live Demo](https://livliv-dev.github.io/player/)] \[[PSD / Rig Importer](https://livliv-dev.github.io/player/example/import.html)] \[[npm](https://www.npmjs.com/package/@livliv-dev/player)]
+
+Zero-dependency WebGL2 character player (\~57 KB gzipped, Apache-2.0, 1.7k+ GitHub stars) featuring audio/text lip sync, MediaPipe webcam face tracking, soft-part ear/cheek physics, and `@livliv-dev/player/import` to directly drive layered PSD files and Nano Banana 3 layered avatar packages (`.k2d`, LangCore, KomaRig, LobeHub, etc.) in the browser. Ships with 23 starter characters and is integrated by projects including [AITuberKit](https://github.com/tegnike/aituber-kit) ⭐ 1,160 | 🐛 18 | 🌐 TypeScript | 📅 2027-01-02 and [VTuber Stage](https://github.com/livliv-dev/vtuber-stage) ⭐ 99 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-31.
+**ActLike AI — Put a Person from One Photo into a Short Video or Trend Clip.**<br>
+*ActLike AI Team.*<br>
+2026\. \[[Website](https://actlikeai.video/)] \[[Trends](https://actlikeai.video/trends)]
+
+Web studio and iPhone app that places a person from a single photo into a short video clip while keeping the original motion, camera movement and audio. Works with preset one-person trend clips or user-uploaded MP4/MOV clips with up to two people; only the user's own photos or people who consented, no public figures.
+
+**Twistavo — Replace 1 to 4 People in a Filmed Clip.**<br>
+*AZERIA IT.*<br>
+2026\. \[[Website](https://twistavo.com)]
+
+AI video studio that replaces 1 to 4 people in a filmed clip and keeps the original sound; paid, one free image.
+
+**TalkPix — Talking-Photo Video API.**<br>
+*TalkPix Team.*<br>
+2026\. \[[Website](https://www.talkpix.ai/)] \[[API Docs](https://www.talkpix.ai/developers)] \[[Examples](https://github.com/TalkPix-AI/talkpix-api-examples) ⭐ 0 | 🐛 0 | 📅 2026-12-12] \[[MCP Server](https://github.com/TalkPix-AI/talkpix-mcp) ⭐ 0 | 🐛 0 | 📅 2026-11-03]
+
+Commercial REST API and web app that animate a single portrait photo into a lip-synced talking video from a text script or uploaded audio. Async jobs with webhooks, Python and Node clients, and a remote MCP server for use from Claude or ChatGPT.
+
+**NanoAvatar: Real-Time Talking Avatars on Android.**<br>
+*[wpydcr](https://github.com/wpydcr).*<br>
+2026\. \[[Code](https://github.com/wpydcr/NanoAvatar) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-12-30] \[[Models](https://huggingface.co/wpydcr/NanoAvatar)] \[[Demo](https://github.com/wpydcr/NanoAvatar#demo) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-12-30] \[[Android APK](https://github.com/wpydcr/NanoAvatar/releases/latest) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-12-30]
+
+Audio-driven talking avatars rendered locally on Android, with streaming generation and an offline voice-recording demo. Also includes a local NVIDIA GPU runtime.
+
+**MeshLite: Real-Time Interactive AI Avatars for Websites and Voice Agents.**<br>
+*Toda Labs.*<br>
+2026\. \[[Website](https://meshlite.io/)] \[[Docs](https://meshlite.io/docs)] \[[LiveKit Plugin](https://github.com/meshlite-avatar/livekit-plugins-meshlite) ⭐ 0 | 🐛 2 | 🌐 Python | 📅 2026-12-25]
+
+Interactive AI avatars drawn on the visitor's own device. Integrates with LiveKit voice agents via `pip install livekit-plugins-meshlite` and with Pipecat bots via `pip install pipecat-meshlite`. Commercial service with a free plan; the plugins are Apache-2.0.
+
+**MartLLM — Talking-Avatar and Lip-Sync Video Models Behind One API.**<br>
+*MartLLM Team.*<br>
+2026\. \[[Website](https://martllm.com/?ref=agent:awesome-digital-human)] \[[API Docs](https://martllm.com/docs/media?ref=agent:awesome-digital-human)] \[[Models](https://martllm.com/models?ref=agent:awesome-digital-human\&type=video)] \[[MCP Server](https://martllm.com/docs/mcp?ref=agent:awesome-digital-human)]
+
+Commercial API marketplace that serves talking-avatar and lip-sync models such as OmniHuman 1.5, Kling AI Avatar Pro, InfiniteTalk, HeyGen Avatar IV and LongCat Avatar 1.6 from one API key: send one face photo and a voice recording to `POST /v1/video/generations` (or a video and a recording for lip sync), billed per started second of the recording. A remote MCP server lets Claude and other MCP clients make the videos.
+
+**TalkAlive — Apache-2.0 Real-Time Interactive Digital Human Runtime (WebRTC Lip-Sync, Browser Live Demo).**<br>
+2026\. \[[Code](https://github.com/dingguoliang8-eng/TalkAlive) ⭐ 24 | 🐛 0 | 🌐 Python | 📅 2027-01-02] \[[Live Demo](https://dingguoliang8-eng.github.io/TalkAlive/)]
+
+Modular real-time conversational avatar runtime: LLM-driven `[emo:*]` emotion choreography, barge-in via `turn_id` cancellation, in-browser WebGL2 green-screen background swap, 6 pluggable ASR/LLM/TTS/lip-sync/knowledge/tool slots. Runs on a laptop without a GPU (mock lip-sync) and switches to MuseTalk 1.5 over WebRTC on GPU. No model weights bundled.
+
+**FastFaceSwap — Real-Time Webcam Face Swap, Restyle and Live Outfit Try-On on Cloud GPUs.**<br>
+*FastFaceSwap Team.*<br>
+2026\. \[[Website](https://fastfaceswap.live/)] \[[Desktop App](https://github.com/fastfaceswap/fastfaceswap-desktop) ⭐ 0 | 🐛 0 | 📅 2026-12-21] \[[Chrome Extension](https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo)]
+
+Live video studio that swaps the user's webcam face with a face they have permission to use, restyles the whole frame (anime, 3D, watercolor), or redresses the upper body in a chosen outfit. Rendering runs on remote GPUs over WebRTC, so no local GPU is needed. Works in the browser, as a Chrome extension, or through a Windows 1080p virtual camera with a lip-synced virtual microphone for OBS, Zoom, Discord and Google Meet. Commercial service with paid credits and a 60-second free trial.
 
 ## 3D/4D Human Avatar Generation and Animation
 
@@ -62,11 +140,11 @@ CVPR 2025. \[[Project page](https://lingtengqiu.github.io/2024/AniGS/)] \[[Paper
 
 **PSHuman: Photorealistic Single-image 3D Human Reconstruction using Cross-Scale Multiview Diffusion**<br>
 *Peng Li, Wangguandong Zheng, Yuan Liu, Tao Yu, Yangguang Li, Siyu Xia, Yan-Pei Cao, Yike Guo.*<br>
-CVPR 2025. \[[Project Page](https://penghtyx.github.io/PSHuman/)]  \[[Paper](https://arxiv.org/pdf/2409.10141)] \[[Code](https://github.com/pengHTYX/PSHuman/) ⭐ 471 | 🐛 22 | 🌐 Python | 📅 2024-12-11] \[[Demo](https://huggingface.co/spaces/RipleysNest/PSHuman)]
+CVPR 2025. \[[Project Page](https://penghtyx.github.io/PSHuman/)]  \[[Paper](https://arxiv.org/pdf/2409.10141)] \[[Code](https://github.com/pengHTYX/PSHuman/) ⭐ 473 | 🐛 22 | 🌐 Python | 📅 2024-12-11] \[[Demo](https://huggingface.co/spaces/RipleysNest/PSHuman)]
 
 **Pippo: High-Resolution Multi-View Humans from a Single Image**<br>
 *Yash Kant, Ethan Weber, Jin Kyu Kim, Rawal Khirodkar, Su Zhaoen, Julieta Martinez, Igor Gilitschenski, Shunsuke Saito, Timur Bagautdinov*<br>
-CVPR 2025. \[[Project page](https://yashkant.github.io/pippo/)] \[[Paper](https://yashkant.github.io/pippo/pippo.pdf)] \[[Code](https://github.com/facebookresearch/pippo) ⭐ 654 | 🐛 14 | 🌐 Python | 📅 2026-07-02]
+CVPR 2025. \[[Project page](https://yashkant.github.io/pippo/)] \[[Paper](https://yashkant.github.io/pippo/pippo.pdf)] \[[Code](https://github.com/facebookresearch/pippo) ⭐ 655 | 🐛 14 | 🌐 Python | 📅 2026-07-02]
 
 **DeClotH: Decomposable 3D Cloth and Human Body Reconstruction from a Single Image**<br>
 *Hyeongjin Nam, Donghwan Kim, Jeongtaek Oh, Kyoung Mu Lee*</br>
@@ -98,7 +176,7 @@ CVPR 2025.  \[[PDF](https://arxiv.org/abs/2503.11143)] \[[Project](https://silen
 
 **DressRecon: Freeform 4D Human Reconstruction from Monocular Video.**<br>
 *Jeff Tan, Donglai Xiang, Shubham Tulsiani, Deva Ramanan, Gengshan Yang.*<br>
-3DV 2025.  \[[PDF](https://arxiv.org/abs/2409.20563)] \[[Project](https://jefftan969.github.io/dressrecon)] \[[Code](https://github.com/jefftan969/dressrecon) ⭐ 148 | 🐛 5 | 🌐 Python | 📅 2025-02-13]
+3DV 2025.  \[[PDF](https://arxiv.org/abs/2409.20563)] \[[Project](https://jefftan969.github.io/dressrecon)] \[[Code](https://github.com/jefftan969/dressrecon) ⭐ 148 | 🐛 5 | 🌐 Python | 📅 2026-12-14]
 
 **Drivable 3D Gaussian Avatars.**<br>
 *Wojciech Zielonka, Timur Bagautdinov, Shunsuke Saito, Michael Zollhöfer, Justus Thies, Javier Romero.*<br>
@@ -106,11 +184,11 @@ CVPR 2025.  \[[PDF](https://arxiv.org/abs/2503.11143)] \[[Project](https://silen
 
 **RodinHD: High-Fidelity 3D Avatar Generation with Diffusion Models.**<br>
 *Bowen Zhang, Yiji Cheng, Chunyu Wang, Ting Zhang, Jiaolong Yang, Yansong Tang, Feng Zhao, Dong Chen, Baining Guo.*<br>
-ECCV 2024. \[[PDF](https://arxiv.org/abs/2407.06938)] \[[Project](https://rodinhd.github.io)] \[[Code](https://github.com/RodinHD/RodinHD) ⭐ 220 | 🐛 0 | 🌐 Python | 📅 2025-01-15]
+ECCV 2024. \[[PDF](https://arxiv.org/abs/2407.06938)] \[[Project](https://rodinhd.github.io)] \[[Code](https://github.com/RodinHD/RodinHD) ⭐ 222 | 🐛 0 | 🌐 Python | 📅 2025-01-15]
 
 **Animatable Gaussians: Learning Pose-dependent Gaussian Maps for High-fidelity Human Avatar Modeling.**<br>
 *Zhe Li, Zerong Zheng, Lizhen Wang, Yebin Liu..*<br>
-CVPR 2024. \[[PDF](http://arxiv.org/abs/2311.16096)] \[[Project](https://animatable-gaussians.github.io)] \[[Code](https://github.com/lizhe00/AnimatableGaussians) ⭐ 1,104 | 🐛 36 | 🌐 Python | 📅 2024-11-16]
+CVPR 2024. \[[PDF](http://arxiv.org/abs/2311.16096)] \[[Project](https://animatable-gaussians.github.io)] \[[Code](https://github.com/lizhe00/AnimatableGaussians) ⭐ 1,103 | 🐛 36 | 🌐 Python | 📅 2024-11-16]
 
 **HumanNorm: Learning Normal Diffusion Model for High-quality and Realistic 3D Human Generation.**<br>
 *Xin Huang, Ruizhi Shao, Qi Zhang, Hongwen Zhang, Ying Feng, Yebin Liu, Qing Wang..*<br>
@@ -146,7 +224,7 @@ CVPR 2024. \[[PDF](http://arxiv.org/abs/2312.04466)]
 
 **GauHuman: Articulated Gaussian Splatting from Monocular Human Videos.**<br>
 *Shoukang Hu, Ziwei Liu.*<br>
-CVPR 2024. \[[PDF](http://arxiv.org/abs/2312.02973v1)] \[[Project](https://skhu101.github.io/GauHuman)] \[[Code](https://github.com/skhu101/GauHuman) ⭐ 425 | 🐛 2 | 🌐 Python | 📅 2024-07-04]
+CVPR 2024. \[[PDF](http://arxiv.org/abs/2312.02973v1)] \[[Project](https://skhu101.github.io/GauHuman)] \[[Code](https://github.com/skhu101/GauHuman) ⭐ 426 | 🐛 2 | 🌐 Python | 📅 2024-07-04]
 
 **FlashAvatar: High-Fidelity Digital Avatar Rendering at 300FPS.**<br>
 *Jun Xiang, Xuan Gao, Yudong Guo, Juyong Zhang.*<br>
@@ -154,11 +232,11 @@ CVPR 2024. \[[PDF](http://arxiv.org/abs/2312.02214v1)] \[[Project](https://ustc3
 
 **PEGASUS: Personalized Generative 3D Avatars with Composable Attributes.**<br>
 *[Hyunsoo Cha](https://research.hyunsoocha.com), [Byungjun Kim](https://bjkim95.github.io), [Hanbyul Joo](https://jhugestar.github.io).*<br>
-CVPR 2024. \[[PDF](https://arxiv.org/pdf/2402.10636)] \[[Project](https://snuvclab.github.io/pegasus)] \[[Code](https://github.com/snuvclab/pegasus) ⭐ 60 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-12-30]
+CVPR 2024. \[[PDF](https://arxiv.org/pdf/2402.10636)] \[[Project](https://snuvclab.github.io/pegasus)] \[[Code](https://github.com/snuvclab/pegasus) ⭐ 61 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-12-26]
 
 **TADA! Text to Animatable Digital Avatars.**<br>
 *[Tingting Liao](https://github.com/TingtingLiao), [Hongwei Yi](https://xyyhw.top), [Yuliang Xiu](http://xiuyuliang.cn), [Jiaxiang Tang](https://me.kiui.moe), [Yangyi Huang](https://github.com/huangyangyi), [Justus Thies](https://justusthies.github.io), [Michael J. Black](https://ps.is.tuebingen.mpg.de/person/black).*<br>
-3DV 2024. \[[PDF](https://arxiv.org)] \[[Project](https://tada.is.tue.mpg.de)] \[[Code](https://github.com/TingtingLiao/TADA) ⭐ 312 | 🐛 6 | 🌐 Python | 📅 2025-04-12]
+3DV 2024. \[[PDF](https://arxiv.org)] \[[Project](https://tada.is.tue.mpg.de)] \[[Code](https://github.com/TingtingLiao/TADA) ⭐ 311 | 🐛 6 | 🌐 Python | 📅 2025-04-12]
 
 **Efficient 3D Articulated Human Generation with Layered Surface Volumes.**<br>
 *Yinghao Xu, Wang Yifan, Alexander W. Bergman, Menglei Chai, Bolei Zhou, Gordon Wetzstein.*<br>
@@ -320,7 +398,7 @@ CVPR 2023. \[[PDF](https://arxiv.org/abs/2305.09641)] \[[Project](https://alexla
 
 **Next3D: Generative Neural Texture Rasterization for 3D-Aware Head Avatars.**<br>
 *[Jingxiang Sun](https://mrtornado24.github.io), [Xuan Wang](https://xuanwangvc.github.io), [Lizhen Wang](https://lizhenwangt.github.io), [Xiaoyu Li](https://xiaoyu258.github.io), [Yong Zhang](https://yzhang2016.github.io/yongnorriszhang.github.io), [Hongwen Zhang](https://hongwenzhang.github.io), [Yebin Liu](http://www.liuyebin.com).*<br>
-CVPR 2023 (Highlight). \[[PDF](https://arxiv.org/pdf/2211.11208.pdf)] \[[Project](https://mrtornado24.github.io/Next3D)] \[[Code](https://github.com/MrTornado24/Next3D) ⭐ 503 | 🐛 25 | 🌐 Python | 📅 2024-10-13]
+CVPR 2023 (Highlight). \[[PDF](https://arxiv.org/pdf/2211.11208.pdf)] \[[Project](https://mrtornado24.github.io/Next3D)] \[[Code](https://github.com/MrTornado24/Next3D) ⭐ 502 | 🐛 25 | 🌐 Python | 📅 2024-10-13]
 
 **BlendFields: Few-Shot Example-Driven Facial Modeling.**<br>
 *Kacper Kania, Stephan J. Garbin, Andrea Tagliasacchi, Virginia Estellers, Kwang Moo Yi, Julien Valentin, Tomasz Trzciński, Marek Kowalski.*<br>
@@ -364,11 +442,11 @@ ICCV 2021. \[[PDF](https://arxiv.org/abs/2107.12512)] \[[Project](https://crisal
 
 **AvatarMe++: Facial Shape and BRDF Inference with Photorealistic Rendering-Aware GANs.**<br>
 *[Alexandros Lattas](https://www.imperial.ac.uk/people/a.lattas), [Stylianos Moschoglou](https://www.doc.ic.ac.uk/~sm3515), [Stylianos Ploumpis](https://www.imperial.ac.uk/people/s.ploumpis), [Baris Gecer](http://barisgecer.github.io), [Abhijeet Ghosh](https://www.doc.ic.ac.uk/~ghosh), [Stefanos Zafeiriou](https://wp.doc.ic.ac.uk/szafeiri).*<br>
-TPAMI 2021. \[[PDF](https://arxiv.org/abs/2112.05957)]  \[[Code](https://github.com/lattas/AvatarMe) ⭐ 175 | 🐛 1 | 📅 2023-10-06]
+TPAMI 2021. \[[PDF](https://arxiv.org/abs/2112.05957)]  \[[Code](https://github.com/lattas/AvatarMe) ⭐ 176 | 🐛 1 | 📅 2023-10-06]
 
 **AvatarMe: Realistically Renderable 3D Facial Reconstruction "in-the-wild".**<br>
 *Alexandros Lattas, Stylianos Moschoglou, Baris Gecer, Stylianos Ploumpis, Vasileios Triantafyllou, Abhijeet Ghosh, Stefanos Zafeiriou.*<br>
-CVPR 2020. \[[PDF](https://arxiv.org/abs/2003.13845)]  \[[Code](https://github.com/lattas/AvatarMe) ⭐ 175 | 🐛 1 | 📅 2023-10-06]
+CVPR 2020. \[[PDF](https://arxiv.org/abs/2003.13845)]  \[[Code](https://github.com/lattas/AvatarMe) ⭐ 176 | 🐛 1 | 📅 2023-10-06]
 
 ## (Clothed) Human Motion Generation
 
@@ -402,19 +480,19 @@ ICLR 2024. \[[PDF](http://arxiv.org/abs/2310.08580)] \[[Project](https://neu-vi.
 
 **MotionDiffuse: Text-Driven Human Motion Generation with Diffusion Model.**<br>
 *[Mingyuan Zhang](https://mingyuan-zhang.github.io), [Zhongang Cai](https://caizhongang.github.io), [Liang Pan](https://github.com/paul007pl), [Fangzhou Hong](https://hongfz16.github.io), [Xinying Guo](https://gxyes.github.io), [Lei Yang](https://yanglei.me), [Ziwei Liu](https://liuziwei7.github.io).*<br>
-TPAMI 2024. \[[PDF](https://arxiv.org/abs/2208.15001)] \[[Project](https://mingyuan-zhang.github.io/projects/MotionDiffuse.html)] \[[Code](https://github.com/mingyuan-zhang/MotionDiffuse) ⭐ 987 | 🐛 29 | 🌐 Python | 📅 2024-07-19]
+TPAMI 2024. \[[PDF](https://arxiv.org/abs/2208.15001)] \[[Project](https://mingyuan-zhang.github.io/projects/MotionDiffuse.html)] \[[Code](https://github.com/mingyuan-zhang/MotionDiffuse) ⭐ 986 | 🐛 29 | 🌐 Python | 📅 2024-07-19]
 
 **TMR: Text-to-Motion Retrieval Using Contrastive 3D Human Motion Synthesis.**<br>
 *Mathis Petrovich, Michael J. Black and Gül Varol.*<br>
-ICCV 2023. \[[PDF](https://arxiv.org/abs/2305.00976)] \[[Project](https://mathis.petrovich.fr/tmr/index.html)] \[[Code](https://github.com/Mathux/TMR) ⭐ 319 | 🐛 3 | 🌐 Python | 📅 2023-12-11]
+ICCV 2023. \[[PDF](https://arxiv.org/abs/2305.00976)] \[[Project](https://mathis.petrovich.fr/tmr/index.html)] \[[Code](https://github.com/Mathux/TMR) ⭐ 321 | 🐛 3 | 🌐 Python | 📅 2023-12-11]
 
 **SINC: Spatial Composition of 3D Human Motions for Simultaneous Action Generation.**<br>
 *Nikos Athanasiou, Mathis Petrovich, Michael J. Black, Gül Varol.*<br>
-ICCV 2023. \[[PDF](https://arxiv.org/abs/2304.10417)] \[[Project](https://sinc.is.tue.mpg.de)] \[[Code](https://github.com/athn-nik/sinc) ⭐ 102 | 🐛 3 | 🌐 Python | 📅 2025-11-05]
+ICCV 2023. \[[PDF](https://arxiv.org/abs/2304.10417)] \[[Project](https://sinc.is.tue.mpg.de)] \[[Code](https://github.com/athn-nik/sinc) ⭐ 103 | 🐛 3 | 🌐 Python | 📅 2025-11-05]
 
 **HumanRF: High-Fidelity Neural Radiance Fields for Humans in Motion.**<br>
 *[Mustafa Işık](https://www.mustafaisik.net), Martin Rünz, Markos Georgopoulos, Taras Khakhulin, Jonathan Starck, Lourdes Agapito, Matthias Nießner.*<br>
-SIGGRAPH 2023. \[[PDF](http://arxiv.org/abs/2305.06356)] \[[Project](http://www.synthesiaresearch.github.io/humanrf)] \[[Code](https://github.com/synthesiaresearch/humanrf) ⭐ 497 | 🐛 17 | 🌐 Python | 📅 2024-09-17] \[[Data](http://www.actors-hq.com)]
+SIGGRAPH 2023. \[[PDF](http://arxiv.org/abs/2305.06356)] \[[Project](http://www.synthesiaresearch.github.io/humanrf)] \[[Code](https://github.com/synthesiaresearch/humanrf) ⭐ 498 | 🐛 17 | 🌐 Python | 📅 2024-09-17] \[[Data](http://www.actors-hq.com)]
 
 **GestureDiffuCLIP: Gesture Diffusion Model with CLIP Latents.**<br>
 *[Tenglong Ao](https://aubrey-ao.github.io), Zeyi Zhang, [Libin Liu](https://libliu.info).*<br>
@@ -422,7 +500,7 @@ SIGGRAPH 2023 (Journal Track). \[[PDF](https://arxiv.org/abs/2303.14613)] \[[Pro
 
 **MDM: Human Motion Diffusion Model.**<br>
 *Guy Tevet, Sigal Raab, Brian Gordon, Yonatan Shafir, Daniel Cohen-Or, Amit H. Bermano.*<br>
-ICLR 2023. \[[PDF](https://arxiv.org/abs/2209.14916)] \[[Project](https://guytevet.github.io/mdm-page)] \[[Code](https://github.com/GuyTevet/motion-diffusion-model) ⭐ 4,160 | 🐛 69 | 🌐 Python | 📅 2025-10-01]
+ICLR 2023. \[[PDF](https://arxiv.org/abs/2209.14916)] \[[Project](https://guytevet.github.io/mdm-page)] \[[Code](https://github.com/GuyTevet/motion-diffusion-model) ⭐ 4,231 | 🐛 69 | 🌐 Python | 📅 2025-10-01]
 
 **MoFusion: A Framework for Denoising-Diffusion-based Motion Synthesis.**<br>
 *[Rishabh Dabral](https://www.cse.iitb.ac.in/~rdabral), [Muhammad Hamza Mughal](https://m-hamza-mughal.github.io), [Vladislav Golyanik](https://people.mpi-inf.mpg.de/~golyanik), [Christian Theobalt](https://people.mpi-inf.mpg.de/~theobalt).*<br>
@@ -434,11 +512,11 @@ ECCV 2022. \[[PDF](https://arxiv.org/abs/2203.08063)] \[[Project](https://guytev
 
 **TEMOS: Generating diverse human motions from textual descriptions.**<br>
 *[Mathis Petrovich](https://mathis.petrovich.fr), Michael J. Black, Gül Varol.*<br>
-ECCV 2022. \[[PDF](https://arxiv.org/abs/2204.14109)] \[[Project](https://mathis.petrovich.fr/temos)] \[[Code](https://github.com/Mathux/TEMOS) ⭐ 457 | 🐛 4 | 🌐 Python | 📅 2023-12-13]
+ECCV 2022. \[[PDF](https://arxiv.org/abs/2204.14109)] \[[Project](https://mathis.petrovich.fr/temos)] \[[Code](https://github.com/Mathux/TEMOS) ⭐ 458 | 🐛 4 | 🌐 Python | 📅 2023-12-13]
 
 **TEACH: Temporal Action Composition for 3D Human.**<br>
 *Nikos Athanasiou, Mathis Petrovich, Michael J. Black, Gül Varol.*<br>
-3DV 2022. \[[PDF](https://arxiv.org/abs/2209.04066)] \[[Project](https://teach.is.tue.mpg.de)] \[[Code](https://github.com/athn-nik/teach) ⭐ 402 | 🐛 2 | 🌐 Python | 📅 2025-11-05]
+3DV 2022. \[[PDF](https://arxiv.org/abs/2209.04066)] \[[Project](https://teach.is.tue.mpg.de)] \[[Code](https://github.com/athn-nik/teach) ⭐ 401 | 🐛 2 | 🌐 Python | 📅 2025-11-05]
 
 ## Clothed Human Digitalization
 
@@ -454,11 +532,11 @@ ICCV 2025. \[[PDF](https://arxiv.org/abs/2508.09137)] \[[Project](https://vcai.m
 
 **LHM: Large Animatable Human Reconstruction Model from a Single Image in Seconds.**<br>
 *Lingteng Qiu, Xiaodong Gu, Peihao Li, Qi Zuo, Weichao Shen, Junfei Zhang, Kejie Qiu, Weihao Yuan, Guanying Chen, Zilong Dong, Liefeng Bo.*<br>
-ICCV 2025. \[[PDF](https://arxiv.org/abs/2503.10625)] \[[Project](https://lingtengqiu.github.io/LHM)] \[[Github](https://github.com/aigc3d/LHM) ⭐ 2,711 | 🐛 53 | 🌐 Python | 📅 2026-03-17]
+ICCV 2025. \[[PDF](https://arxiv.org/abs/2503.10625)] \[[Project](https://lingtengqiu.github.io/LHM)] \[[Github](https://github.com/aigc3d/LHM) ⭐ 2,728 | 🐛 52 | 🌐 Python | 📅 2026-03-17]
 
 **ETCH: Generalizing Body Fitting to Clothed Humans via Equivariant Tightness.**<br>
 *Boqian Li, Haiwen Feng, Zeyu Cai, Michael J. Black, Yuliang Xiu.*<br>
-ICCV 2025. \[[PDF](https://arxiv.org/abs/2503.10624)] \[[Project](https://boqian-li.github.io/ETCH)] \[[Github](https://github.com/boqian-li/ETCH) ⭐ 148 | 🐛 1 | 🌐 Python | 📅 2025-09-26]
+ICCV 2025. \[[PDF](https://arxiv.org/abs/2503.10624)] \[[Project](https://boqian-li.github.io/ETCH)] \[[Github](https://github.com/boqian-li/ETCH) ⭐ 150 | 🐛 1 | 🌐 Python | 📅 2025-09-26]
 
 **PARTE: Part-Guided Texturing for 3D Human Reconstruction from a Single Image.**<br>
 *Hyeongjin Nam, Donghwan Kim, Gyeongsik Moon, Kyoung Mu Lee.*<br>
@@ -502,7 +580,7 @@ CVPR 2024. \[[PDF](http://arxiv.org/abs/2312.05210)] \[[Project](https://neuralb
 
 **GaussianAvatar: Towards Realistic Human Avatar Modeling from A Single Video Via Animatable 3D Gaussians.**<br>
 *Liangxiao Hu, Hongwen Zhang, Yuxiang Zhang, Boyao Zhou, Boning Liu, Shengping Zhang, Liqiang Nie.*<br>
-CVPR 2024. \[[PDF](http://arxiv.org/abs/2312.02134)] \[[Project](https://huliangxiao.github.io/GaussianAvatar)] \[[Github](https://github.com/aipixel/GaussianAvatar) ⭐ 609 | 🐛 55 | 🌐 Python | 📅 2024-03-26]
+CVPR 2024. \[[PDF](http://arxiv.org/abs/2312.02134)] \[[Project](https://huliangxiao.github.io/GaussianAvatar)] \[[Github](https://github.com/aipixel/GaussianAvatar) ⭐ 611 | 🐛 55 | 🌐 Python | 📅 2026-12-11]
 
 **SiTH: Single-view Textured Human Reconstruction with Image-Conditioned Diffusion.**<br>
 *[Hsuan-I Ho](https://azuxmioy.github.io), [Jie Song](https://ait.ethz.ch/people/song), [Otmar Hilliges](https://ait.ethz.ch/people/hilliges).*<br>
@@ -554,7 +632,7 @@ ICCV 2023. \[[PDF](https://arxiv.org/abs/2308.06554)]
 
 **HumanRF: High-Fidelity Neural Radiance Fields for Humans in Motion.**<br>
 *[Mustafa Işık](https://www.mustafaisik.net), Martin Rünz, Markos Georgopoulos, Taras Khakhulin, Jonathan Starck, Lourdes Agapito, Matthias Nießner.*<br>
-SIGGRAPH 2023. \[[PDF](http://arxiv.org/abs/2305.06356)] \[[Project](http://www.synthesiaresearch.github.io/humanrf)] \[[Code](https://github.com/synthesiaresearch/humanrf) ⭐ 497 | 🐛 17 | 🌐 Python | 📅 2024-09-17] \[[Data](http://www.actors-hq.com)]
+SIGGRAPH 2023. \[[PDF](http://arxiv.org/abs/2305.06356)] \[[Project](http://www.synthesiaresearch.github.io/humanrf)] \[[Code](https://github.com/synthesiaresearch/humanrf) ⭐ 498 | 🐛 17 | 🌐 Python | 📅 2024-09-17] \[[Data](http://www.actors-hq.com)]
 
 **AvatarReX: Real-time Expressive Full-body Avatars.**<br>
 *Zerong Zheng, Xiaochen Zhao, Hongwen Zhang, Boning Liu, Yebin Liu.*<br>
@@ -602,7 +680,7 @@ CVPR 2023. \[[PDF](https://arxiv.org/abs/2303.14368)]
 
 **High-fidelity 3D Human Digitization from Single 2K Resolution Images.**<br>
 *Sang-Hun Han, Min-Gyu Park, Ju Hong Yoon, Ju-Mi Kang, Young-Jae Park, Hae-Gon Jeon.*<br>
-CVPR 2023 (Highlight). \[[PDF](https://arxiv.org/abs/2303.15108)] \[[Code](https://github.com/SangHunHan92/2K2K) ⭐ 265 | 🐛 11 | 🌐 Python | 📅 2026-11-11]
+CVPR 2023 (Highlight). \[[PDF](https://arxiv.org/abs/2303.15108)] \[[Code](https://github.com/SangHunHan92/2K2K) ⭐ 267 | 🐛 11 | 🌐 Python | 📅 2026-11-11]
 
 **Learning Neural Volumetric Representations of Dynamic Humans in Minutes.**<br>
 *Chen Geng, Sida Peng, Zhen Xu, Hujun Bao, Xiaowei Zhou.*<br>
@@ -618,15 +696,15 @@ CVPR 2023. \[[PDF](https://arxiv.org/abs/2212.06135)] \[[Project](https://3d-ava
 
 **ECON: Explicit Clothed humans Obtained from Normals.**<br>
 *Yuliang Xiu, Jinlong Yang, Xu Cao, Dimitrios Tzionas, Michael J. Black.*<br>
-CVPR 2023. \[[PDF](https://arxiv.org/abs)] \[[Project](https://xiuyuliang.cn/econ)] \[[Code](https://github.com/YuliangXiu/ECON) ⭐ 1,216 | 🐛 41 | 🌐 Python | 📅 2024-09-17]
+CVPR 2023. \[[PDF](https://arxiv.org/abs)] \[[Project](https://xiuyuliang.cn/econ)] \[[Code](https://github.com/YuliangXiu/ECON) ⭐ 1,230 | 🐛 41 | 🌐 Python | 📅 2024-09-17]
 
 **X-Avatar: Expressive Human Avatars.**<br>
 *[Kaiyue Shen](https://skype-line.github.io), Chen Guo, Manuel Kaufmann, Juan Jose Zarate, Julien Valentin, Jie Song, Otmar Hilliges.*<br>
-CVPR 2023. \[[PDF](https://arxiv.org/abs/2303.04805)] \[[Project](https://skype-line.github.io/projects/X-Avatar)] \[[Code](https://github.com/Skype-line/X-Avatar) ⭐ 418 | 🐛 7 | 🌐 Python | 📅 2024-05-27]
+CVPR 2023. \[[PDF](https://arxiv.org/abs/2303.04805)] \[[Project](https://skype-line.github.io/projects/X-Avatar)] \[[Code](https://github.com/Skype-line/X-Avatar) ⭐ 417 | 🐛 7 | 🌐 Python | 📅 2024-05-27]
 
 **InstantAvatar: Learning Avatars from Monocular Video in 60 Seconds.**<br>
 *Tianjian Jiang, Xu Chen, Jie Song, Otmar Hilliges.*<br>
-CVPR 2022. \[[PDF](https://arxiv.org/abs/2212.10550)] \[[Project](https://tijiang13.github.io/InstantAvatar)] \[[Code](https://github.com/tijiang13/InstantAvatar) ⭐ 430 | 🐛 13 | 🌐 Python | 📅 2024-08-02]
+CVPR 2022. \[[PDF](https://arxiv.org/abs/2212.10550)] \[[Project](https://tijiang13.github.io/InstantAvatar)] \[[Code](https://github.com/tijiang13/InstantAvatar) ⭐ 431 | 🐛 13 | 🌐 Python | 📅 2024-08-02]
 
 **Learning Visibility Field for Detailed 3D Human Reconstruction and Relighting.**<br>
 *Ruichen Zheng, Peng Li, Haoqian Wang, Tao Yu.*<br>
@@ -650,7 +728,7 @@ NeurIPS 2022. \[[PDF](https://openreview.net/pdf?id=lgj33-O1Ely)] \[[Project](ht
 
 **FOF: Learning Fourier Occupancy Field for Monocular Real-time Human Reconstruction.**<br>
 *[Qiao Feng](https://fengq1a0.github.io), [Yebin Liu](http://www.liuyebin.com), [Yu-Kun Lai](https://users.cs.cf.ac.uk/Yukun.Lai), [Jingyu Yang](http://seea.tju.edu.cn/info/1015/1608.htm), [Kun Li](http://cic.tju.edu.cn/faculty/likun).*<br>
-NeurIPS 2022. \[[PDF](https://arxiv.org/abs/2206.02194)] \[[Project](https://cic.tju.edu.cn/faculty/likun/projects/FOF/index.html)] \[[Code](https://github.com/fengq1a0/FOF) ⭐ 103 | 🐛 1 | 🌐 Python | 📅 2026-11-09]
+NeurIPS 2022. \[[PDF](https://arxiv.org/abs/2206.02194)] \[[Project](https://cic.tju.edu.cn/faculty/likun/projects/FOF/index.html)] \[[Code](https://github.com/fengq1a0/FOF) ⭐ 104 | 🐛 1 | 🌐 Python | 📅 2026-11-09]
 
 Dual-Space NeRF: Learning Animatable Avatars and Scene Lighting in Separate Spaces
 Yihao Zhi, Shenhan Qian, Xinhao Yan, Shenghua Gao
@@ -686,7 +764,7 @@ ECCV 2022. \[[PDF](https://arxiv.org/abs/2204.08839)] \[[Project](https://nogu-a
 
 **NeuMan: Neural Human Radiance Field from a Single Video.**<br>
 *Wei Jiang, Kwang Moo Yi, Golnoosh Samei, Oncel Tuzel, Anurag Ranjan.*<br>
-ECCV 2022. \[[PDF](https://arxiv.org/abs/2203.10157)] \[[Code](https://github.com/apple/ml-neuman) ⭐ 1,285 | 🐛 55 | 🌐 Python | 📅 2026-09-11]
+ECCV 2022. \[[PDF](https://arxiv.org/abs/2203.10157)] \[[Code](https://github.com/apple/ml-neuman) ⭐ 1,283 | 🐛 55 | 🌐 Python | 📅 2026-09-11]
 
 **ARAH: Animatable Volume Rendering of Articulated Human SDFs.**<br>
 *[Shaofei Wang](https://taconite.github.io), [Katja Schwarz](https://katjaschwarz.github.io), [Andreas Geiger](http://www.cvlibs.net), [Siyu Tang](https://vlg.inf.ethz.ch/team/Prof-Dr-Siyu-Tang.html).*<br>
@@ -714,7 +792,7 @@ ECCV 2022. \[[PDF](https://arxiv.org/abs/2207.09835)]
 
 **3D Clothed Human Reconstruction in the Wild.**<br>
 *Gyeongsik Moon, Hyeongjin Nam, Takaaki Shiratori, Kyoung Mu Lee.*<br>
-ECCV 2022. \[[PDF](https://arxiv.org/abs/2207.10053)] \[[Project](https://github.com/hygenie1228/ClothWild_RELEASE/blob/main) ⭐ 203 | 🐛 4 | 🌐 Python | 📅 2024-04-08]
+ECCV 2022. \[[PDF](https://arxiv.org/abs/2207.10053)] \[[Project](https://github.com/hygenie1228/ClothWild_RELEASE/blob/main) ⭐ 202 | 🐛 4 | 🌐 Python | 📅 2024-04-08]
 
 **NDF: Neural Deformable Fields for Dynamic Human Modelling.**<br>
 *Ruiqi Zhang, Jie Chen.*<br>
@@ -790,7 +868,7 @@ CVPR 2022. \[[PDF](http://cic.tju.edu.cn/faculty/likun/projects/HF-Avatar/assets
 
 **ICON: Implicit Clothed humans Obtained from Normals.**<br>
 *[Yuliang Xiu](https://ps.is.tuebingen.mpg.de/person/yxiu), [Jinlong Yang](https://ps.is.tuebingen.mpg.de/person/jyang), [Dimitrios Tzionas](https://ps.is.mpg.de/~dtzionas), [Michael J. Black](https://ps.is.tuebingen.mpg.de/person/black).*<br>
-CVPR 2022. \[[PDF](https://arxiv.org/abs/2112.09127)] \[[Code](https://github.com/YuliangXiu/ICON) ⭐ 1,678 | 🐛 52 | 🌐 Python | 📅 2023-11-23]
+CVPR 2022. \[[PDF](https://arxiv.org/abs/2112.09127)] \[[Code](https://github.com/YuliangXiu/ICON) ⭐ 1,684 | 🐛 52 | 🌐 Python | 📅 2023-11-23]
 
 **DoubleField: Bridging the Neural Surface and Radiance Fields for High-fidelity Human Rendering.**<br>
 *Ruizhi Shao, Hongwen Zhang, He Zhang, Yanpei Cao, Tao Yu, Yebin Liu.*<br>
@@ -854,7 +932,7 @@ TPAMI 2021. \[[PDF](https://arxiv.org/abs/2108.02931)]
 
 **RSC-Net: 3D Human Pose, Shape and Texture from Low-Resolution Images and Videos.**<br>
 *Xiangyu Xu, Hao Chen, Francesc Moreno-Noguer, Laszlo A. Jeni, Fernando De la Torre.*<br>
-TPAMI 2021. \[[PDF](https://arxiv.org/abs/2103.06498)] \[[Code](https://github.com/xuxy09/RSC-Net) ⭐ 54 | 🐛 4 | 🌐 Python | 📅 2025-06-19] \[[Project](https://sites.google.com/view/xiangyuxu/3d_eccv20)]
+TPAMI 2021. \[[PDF](https://arxiv.org/abs/2103.06498)] \[[Code](https://github.com/xuxy09/RSC-Net) ⭐ 53 | 🐛 4 | 🌐 Python | 📅 2025-06-19] \[[Project](https://sites.google.com/view/xiangyuxu/3d_eccv20)]
 
 **A Deeper Look into DeepCap.**<br>
 *[Marc Habermann](http://people.mpi-inf.mpg.de/~mhaberma), [Weipeng Xu](http://people.mpi-inf.mpg.de/~wxu), [Michael Zollhoefer](https://zollhoefer.com), [Gerard Pons-Moll](https://www.mpi-inf.mpg.de/departments/computer-vision-and-multimodal-computing/people/gerard-pons-moll), [Christian Theobalt](http://www.mpi-inf.mpg.de/~theobalt).*<br>
@@ -922,7 +1000,7 @@ ICCV 2021. \[[PDF](https://openaccess.thecvf.com/content/ICCV2021/html/Hu_EgoRen
 
 **SNARF: Differentiable Forward Skinning for Animating Non-Rigid Neural Implicit Shapes.**<br>
 *[Xu Chen](https://ait.ethz.ch/people/xu), [Yufeng Zheng](https://ait.ethz.ch/people/zhengyuf), [Michael J. Black](https://ps.is.mpg.de/~black), [Otmar Hilliges](https://ait.ethz.ch/people/hilliges), [Andreas Geiger](http://www.cvlibs.net).*<br>
-ICCV 2021. \[[PDF](https://arxiv.org/abs/2104.03953)] \[\[Project]\(<https://xuchen-ethz.github.io/snarf/>] \[[Code](https://github.com/xuchen-ethz/snarf) ⭐ 297 | 🐛 3 | 🌐 Python | 📅 2023-05-20]
+ICCV 2021. \[[PDF](https://arxiv.org/abs/2104.03953)] \[\[Project]\(<https://xuchen-ethz.github.io/snarf/>] \[[Code](https://github.com/xuchen-ethz/snarf) ⭐ 298 | 🐛 3 | 🌐 Python | 📅 2023-05-20]
 
 **Neural-GIF: Neural Generalized Implicit Functions for Animating People in Clothing.**<br>
 *[Garvita Tiwari](https://virtualhumans.mpi-inf.mpg.de/people/Tiwari.html), Nikolaos Sarafianos, [Tony Tung](https://sites.google.com/site/tony2ng), Gerard Pons-Moll.*<br>
@@ -946,7 +1024,7 @@ ICCV 2021. \[[PDF](http://www.liuyebin.com/dmc/assets/main.pdf)] \[[Project](htt
 
 **Animatable Neural Radiance Fields for Human Body Modeling.**<br>
 *[Sida Peng](https://pengsida.net), Junting Dong, Qianqian Wang, Shangzhan Zhang, Qing Shuai, Hujun Bao, Xiaowei Zhou.*<br>
-ICCV 2021. \[[PDF](https://arxiv.org/abs/2105.02872)] \[[Project](https://zju3dv.github.io/animatable_nerf)] \[[Code](https://github.com/zju3dv/animatable_nerf) ⭐ 525 | 🐛 6 | 🌐 Python | 📅 2026-09-15]
+ICCV 2021. \[[PDF](https://arxiv.org/abs/2105.02872)] \[[Project](https://zju3dv.github.io/animatable_nerf)] \[[Code](https://github.com/zju3dv/animatable_nerf) ⭐ 526 | 🐛 6 | 🌐 Python | 📅 2026-09-15]
 
 **Animatable Neural Radiance Fields for Modeling Dynamic Human Bodies.**<br>
 *Sida Peng, Junting Dong, Qianqian Wang, Shangzhan Zhang, Qing Shuai, Xiaowei Zhou, Hujun Bao.*<br>
@@ -954,7 +1032,7 @@ ICCV 2021. \[[PDF](https://arxiv.org/pdf/2203.08133.pdf)] \[[Project](https://zj
 
 **Function4D: Real-time Human Volumetric Capture from Very Sparse Consumer RGBD Sensors.**<br>
 *Tao Yu, Zerong Zheng, Kaiwen Guo, Pengpeng Liu, Qionghai Dai, Yebin Liu.*<br>
-CVPR 2021 (oral). \[[PDF](http://www.liuyebin.com/Function4D/assets/Function4D.pdf)] \[[Project](http://www.liuyebin.com/Function4D/Function4D.html)] \[[THuman2.0 Dataset](https://github.com/ytrock/THuman2.0-Dataset) ⭐ 381 | 🐛 20 | 📅 2024-09-14]
+CVPR 2021 (oral). \[[PDF](http://www.liuyebin.com/Function4D/assets/Function4D.pdf)] \[[Project](http://www.liuyebin.com/Function4D/Function4D.html)] \[[THuman2.0 Dataset](https://github.com/ytrock/THuman2.0-Dataset) ⭐ 384 | 🐛 20 | 📅 2024-09-14]
 
 **POSEFusion: Pose-guided Selective Fusion for Single-view Human Volumetric Capture.**<br>
 *[Zhe Li](https://lizhe00.github.io), Tao Yu, Zerong Zheng, Kaiwen Guo, Yebin Liu.*<br>
@@ -978,7 +1056,7 @@ CVPR 2021. \[[PDF](http://arxiv.org/abs/2103.17266)]
 
 **StereoPIFu: Depth Aware Clothed Human Digitization via Stereo Vision.**<br>
 *Yang Hong, [Juyong Zhang](http://staff.ustc.edu.cn/~juyong), Boyi Jiang, [Yudong Guo](https://yudongguo.github.io), Ligang Liu, Hujun Bao.*<br>
-CVPR 2021. \[[PDF](https://arxiv.org/abs/2104.05289)] \[[Project](https://crishy1995.github.io/StereoPIFuProject)] \[[Code](https://github.com/CrisHY1995/StereoPIFu_Code) ⭐ 103 | 🐛 7 | 🌐 Python | 📅 2021-04-25]
+CVPR 2021. \[[PDF](https://arxiv.org/abs/2104.05289)] \[[Project](https://crishy1995.github.io/StereoPIFuProject)] \[[Code](https://github.com/CrisHY1995/StereoPIFu_Code) ⭐ 104 | 🐛 7 | 🌐 Python | 📅 2021-04-25]
 
 **LASR: Learning Articulated Shape Reconstruction from a Monocular Video.**<br>
 *Gengshan Yang, Deqing Sun, Varun Jampani, Daniel Vlasic, Forrester Cole, Huiwen Chang, Deva Ramanan, William T. Freeman, Ce Liu.*<br>
@@ -1058,7 +1136,7 @@ ECCV 2020. \[[PDF](https://arxiv.org/abs/2004.00214)]
 
 **MonoPort: Monocular Real-Time Volumetric Performance Capture.**<br>
 *Ruilong Li, Yuliang Xiu, Shunsuke Saito, Zeng Huang, Kyle Olszewski, Hao Li.*<br>
-ECCV 2020. \[[PDF](https://arxiv.org/abs/2007.13988)] \[[Code](https://github.com/Project-Splinter/MonoPort) ⭐ 578 | 🐛 13 | 🌐 Python | 📅 2022-06-28]
+ECCV 2020. \[[PDF](https://arxiv.org/abs/2007.13988)] \[[Code](https://github.com/Project-Splinter/MonoPort) ⭐ 576 | 🐛 13 | 🌐 Python | 📅 2022-06-28]
 
 **3D Human Shape and Pose from a Single Low-Resolution Image with Self-Supervised Learning.**<br>
 *Xiangyu Xu, Hao Chen, Francesc Moreno-Noguer, Laszlo A. Jeni, Fernando De la Torre.*<br>
@@ -1074,7 +1152,7 @@ ECCV 2020. \[[PDF](https://arxiv.org/abs/2008.08535)] \[[Project](http://star.is
 
 **I2L-MeshNet: Image-to-Lixel Prediction Network for Accurate 3D Human Pose and Mesh Estimation from a Single RGB Image.**<br>
 *Gyeongsik Moon, Kyoung Mu Lee.*<br>
-ECCV 2020. \[[PDF](https://arxiv.org/abs/2008.03713)] \[[Code](https://github.com/mks0601/I2L-MeshNet_RELEASE) ⭐ 738 | 🐛 51 | 🌐 Python | 📅 2024-07-10]
+ECCV 2020. \[[PDF](https://arxiv.org/abs/2008.03713)] \[[Code](https://github.com/mks0601/I2L-MeshNet_RELEASE) ⭐ 739 | 🐛 51 | 🌐 Python | 📅 2024-07-10]
 
 **Appearance Consensus Driven Self-Supervised Human Mesh Recovery.**<br>
 *Jogendra Nath Kundu, Mugalodi Rakesh, Varun Jampani, Rahul Mysore Venkatesh, R. Venkatesh Babu.*<br>
@@ -1142,7 +1220,7 @@ CVPR 2020. \[[PDF](https://gvv.mpi-inf.mpg.de/projects/2020-cvpr-eventcap/data/p
 
 **DeepDeform: Learning Non-rigid RGB-D Reconstruction with Semi-supervised Data.**<br>
 *Aljaž Božič, Michael Zollhöfer, Christian Theobalt, Matthias Nießner.*<br>
-CVPR 2020. \[[PDF](https://arxiv.org/abs/1912.04302)] \[[Project](https://pure.mpg.de/pubman/faces/ViewItemOverviewPage.jsp?itemId=item_3187203)] \[[Code](https://github.com/AljazBozic/DeepDeform) ⭐ 188 | 🐛 2 | 🌐 C++ | 📅 2020-10-15] \[[DeepDeform Benchmark](http://kaldir.vc.in.tum.de/deepdeform_benchmark)]
+CVPR 2020. \[[PDF](https://arxiv.org/abs/1912.04302)] \[[Project](https://pure.mpg.de/pubman/faces/ViewItemOverviewPage.jsp?itemId=item_3187203)] \[[Code](https://github.com/AljazBozic/DeepDeform) ⭐ 190 | 🐛 2 | 🌐 C++ | 📅 2020-10-15] \[[DeepDeform Benchmark](http://kaldir.vc.in.tum.de/deepdeform_benchmark)]
 
 **Implicit Functions in Feature Space for 3D Shape Reconstruction and Completion.**<br>
 *Julian Chibane, [Thiemo Alldieck](https://graphics.tu-bs.de/people/alldieck), Gerard Pons-Moll.*<br>
@@ -1182,7 +1260,7 @@ TPAMI 2019. \[[PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=\&arnumber=87
 
 **PIFu: Pixel-Aligned Implicit Function for High-Resolution Clothed Human Digitization.**<br>
 *Shunsuke Saito, Zeng Huang, Ryota Natsume, Shigeo Morishima, Angjoo Kanazawa, Hao Li.*<br>
-ICCV 2019. \[[PDF](https://arxiv.org/pdf/1905.05172.pdf)] \[[Project](shunsukesaito.github.io/PIFu)] \[[Code](https://github.com/shunsukesaito/PIFu) ⭐ 1,823 | 🐛 60 | 🌐 Python | 📅 2023-11-24]
+ICCV 2019. \[[PDF](https://arxiv.org/pdf/1905.05172.pdf)] \[[Project](shunsukesaito.github.io/PIFu)] \[[Code](https://github.com/shunsukesaito/PIFu) ⭐ 1,822 | 🐛 60 | 🌐 Python | 📅 2023-11-24]
 
 **Multi-Garment Net\_Learning to Dress 3D people from Images.**<br>
 *Bharat Lal Bhatnagar, Garvita Tiwari, Christian Theobalt, Gerard Pons-Moll.*<br>
@@ -1244,7 +1322,7 @@ ICCV 2017. \[[PDF](http://liuyebin.com/bodyfusion/bodyfusion_files/BdyFu_ICC7.pd
 
 **4D-DRESS: A 4D Dataset of Real-world Human Clothing with Semantic Annotations.**<br>
 *[Wenbo Wang](https://wenbwa.github.io), [Hsuan-I Ho](https://ait.ethz.ch/people/hohs), [Chen Guo](https://ait.ethz.ch/people/cheguo), [Boxiang Rong](https://ribosome-rbx.github.io), [Artur Grigorev](https://ait.ethz.ch/people/agrigorev), [Jie Song](https://ait.ethz.ch/people/song), [Juan Jose Zarate](https://ait.ethz.ch/people/jzarate), [Otmar Hilliges](https://ait.ethz.ch/people/hilliges).*<br>
-CVPR 2024 (Highlight). \[[PDF](https://arxiv.org/abs/2404.18630)] \[[Project](https://eth-ait.github.io/4d-dress)] \[[Data](https://4d-dress.ait.ethz.ch)] \[[Code](https://github.com/eth-ait/4d-dress) ⭐ 144 | 🐛 3 | 🌐 Python | 📅 2025-11-27]
+CVPR 2024 (Highlight). \[[PDF](https://arxiv.org/abs/2404.18630)] \[[Project](https://eth-ait.github.io/4d-dress)] \[[Data](https://4d-dress.ait.ethz.ch)] \[[Code](https://github.com/eth-ait/4d-dress) ⭐ 146 | 🐛 3 | 🌐 Python | 📅 2025-11-27]
 
 **A Generative Multi-Resolution Pyramid and Normal-Conditioning 3D Cloth Draping.**<br>
 *Hunor Laczkó, Meysam Madadi, Sergio Escalera, Jordi Gonzalez.*<br>
@@ -1260,7 +1338,7 @@ CVPR 2023. \[[PDF](http://arxiv.org/abs/2305.14236)] \[[Project](https://lingten
 
 **HOOD: Hierarchical Graphs for Generalized Modelling of Clothing Dynamics.**<br>
 *[Artur Grigorev](https://dolorousrtur.github.io), [Bernhard Thomaszewski](https://n.ethz.ch/~bthomasz/index.html), [Michael J. Black](https://ps.is.mpg.de/~black), [Otmar Hilliges](https://ait.ethz.ch/people/hilliges).*<br>
-CVPR 2023. \[[PDF](https://arxiv.org/abs/2212.07242)] \[[Project](https://dolorousrtur.github.io/hood)] \[[Code](https://github.com/Dolorousrtur/HOOD) ⭐ 208 | 🐛 16 | 🌐 Python | 📅 2025-05-20]
+CVPR 2023. \[[PDF](https://arxiv.org/abs/2212.07242)] \[[Project](https://dolorousrtur.github.io/hood)] \[[Code](https://github.com/Dolorousrtur/HOOD) ⭐ 212 | 🐛 16 | 🌐 Python | 📅 2025-05-20]
 
 **Deep Deformation Detail Synthesis for Thin Shell Models.**<br>
 *Lan Chen, Lin Gao, Jie Yang, Shibiao Xu, Juntao Ye, Xiaopeng Zhang, Yu-Kun Lai.*<br>
@@ -1276,7 +1354,7 @@ SIGGRAPH 2022. \[[PDF](https://arxiv.org/abs/2205.01355)] \[[Code](https://githu
 
 **DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact.**<br>
 *[Yifei Li](https://people.csail.mit.edu/liyifei), [Tao Du](https://people.csail.mit.edu/taodu), [Kui Wu](https://people.csail.mit.edu/kuiwu), [Jie Xu](http://people.csail.mit.edu/jiex), [Wojciech Matusik](https://cdfg.csail.mit.edu/wojciech).*<br>
-TOG 2022. \[[PDF](https://arxiv.org/abs/2106.05306)] \[[Project](https://people.csail.mit.edu/liyifei/publication/diffcloth-differentiable-cloth-simulator)] \[[Code](https://github.com/omegaiota/DiffCloth) ⭐ 437 | 🐛 8 | 🌐 C++ | 📅 2024-05-10]
+TOG 2022. \[[PDF](https://arxiv.org/abs/2106.05306)] \[[Project](https://people.csail.mit.edu/liyifei/publication/diffcloth-differentiable-cloth-simulator)] \[[Code](https://github.com/omegaiota/DiffCloth) ⭐ 439 | 🐛 8 | 🌐 C++ | 📅 2024-05-10]
 
 **DIG: Draping Implicit Garment over the Human Body.**<br>
 *Ren Li, Benoît Guillard, Edoardo Remelli, Pascal Fua.*<br>
@@ -1284,7 +1362,7 @@ ACCV 2022. \[[PDF](https://arxiv.org/abs/2209.10845)]
 
 **SNUG: Self-Supervised Neural Dynamic Garments.**<br>
 *Igor Santesteban, Miguel A. Otaduy, Dan Casas.*<br>
-CVPR 2022 (Oral). \[[PDF](https://arxiv.org/abs/2204.02219)] \[[Project](http://mslab.es/projects/SNUG)] \[[Code](https://github.com/isantesteban/snug) ⭐ 205 | 🐛 4 | 🌐 Python | 📅 2022-06-08]
+CVPR 2022 (Oral). \[[PDF](https://arxiv.org/abs/2204.02219)] \[[Project](http://mslab.es/projects/SNUG)] \[[Code](https://github.com/isantesteban/snug) ⭐ 206 | 🐛 4 | 🌐 Python | 📅 2022-06-08]
 
 **Registering Explicit to Implicit: Towards High-Fidelity Garment mesh Reconstruction from Single Images.**<br>
 *Heming Zhu, Lingteng Qiu, Yuda Qiu, Xiaoguang Han.*<br>
@@ -1368,6 +1446,14 @@ TOG 2012. \[[PDF](https://dl.acm.org/citation.cfm?doid=2185520.2185531)] \[[Proj
 
 ## Human Image and Video Generation
 
+**HairPort: In-context 3D-aware Hair Import and Transfer for Images.**<br>
+*Alireza Heidari, Amir Alimohammadi, Ali Mahdavi-Amiri.*<br>
+SIGGRAPH 2026. \[[PDF](https://arxiv.org/abs/2606.12562)] \[[Project](https://deepmancer.github.io/HairPort/)] \[[Code](https://github.com/deepmancer/HairPort) ⭐ 46 | 🐛 3 | 🌐 Python | 📅 2026-07-17] \[[Data](https://huggingface.co/datasets/deepmancer/baldy)]
+
+**PVSync: A Unified Lip-Sync Expert for Timing and Articulation.**<br>
+*Kevin Stephen, Varun Menon, Timo Mertens, Nikita Drobyshev.*<br>
+arXiv 2026. \[[PDF](https://arxiv.org/abs/2610.09223)]
+
 **FaceShot: Bring Any Character into Life.**<br>
 *Junyao Gao, Yanan Sun, Fei Shen, Xin Jiang, Zhening Xing, Kai Chen, Cairong Zhao.*<br>
 ICLR 2025. \[[PDF](https://arxiv.org/abs/2503.00740)] \[[Project](https://faceshot2024.github.io/faceshot)]
@@ -1386,11 +1472,11 @@ ICCV 2023. \[[PDF](http://arxiv.org/abs/2309.04800)]
 
 **UnitedHuman: Harnessing Multi-Source Data for High-Resolution Human Generation.**<br>
 *Jianglin Fu, Shikai Li, Yuming Jiang, Kwan-Yee Lin, Wayne Wu, Ziwei Liu.*<br>
-ICCV 2023. \[[PDF](https://arxiv.org/abs/2309.14335)] \[[Project](https://unitedhuman.github.io)] \[[Github](https://github.com/UnitedHuman/UnitedHuman) ⭐ 86 | 🐛 2 | 🌐 Python | 📅 2024-01-02]
+ICCV 2023. \[[PDF](https://arxiv.org/abs/2309.14335)] \[[Project](https://unitedhuman.github.io)] \[[Github](https://github.com/UnitedHuman/UnitedHuman) ⭐ 85 | 🐛 2 | 🌐 Python | 📅 2024-01-02]
 
 **Text2Performer: Text-Driven Human Video Generation.**<br>
 *Yuming Jiang, Shuai Yang, Tong Liang Koh, Wayne Wu, Chen Change Loy, Ziwei Liu.*<br>
-ICCV 2023. \[[PDF](https://arxiv.org/pdf/2304.08483.pdf)] \[[Project](https://yumingj.github.io/projects/Text2Performer.html)] \[[Code](https://github.com/yumingj/Text2Performer) ⭐ 325 | 🐛 1 | 🌐 Python | 📅 2023-09-29]
+ICCV 2023. \[[PDF](https://arxiv.org/pdf/2304.08483.pdf)] \[[Project](https://yumingj.github.io/projects/Text2Performer.html)] \[[Code](https://github.com/yumingj/Text2Performer) ⭐ 323 | 🐛 1 | 🌐 Python | 📅 2023-09-29]
 
 **Text-guided 3D Human Generation from 2D Collections.**<br>
 *Tsu-Jui Fu, Wenhan Xiong, Yixin Nie, Jingyu Liu, Barlas Oğuz, William Yang Wang.*<br>
@@ -1406,7 +1492,7 @@ ECCV 2022. \[[PDF](https://arxiv.org/abs/2204.11823)] \[[Code](https://youtu.be/
 
 **Text2Human: Text-Driven Controllable Human Image Generation.**<br>
 *Yuming Jiang, Shuai Yang, Haonan Qiu, Wayne Wu, Chen Change Loy, Ziwei Liu.*<br>
-SIGGRAPH 2022. \[[PDF](https://arxiv.org/abs/2205.15996)] \[[Code](https://github.com/yumingj/Text2Human) ⭐ 842 | 🐛 9 | 🌐 Python | 📅 2024-07-24] \[[Project](https://yumingj.github.io/projects/Text2Human.html)]
+SIGGRAPH 2022. \[[PDF](https://arxiv.org/abs/2205.15996)] \[[Code](https://github.com/yumingj/Text2Human) ⭐ 841 | 🐛 9 | 🌐 Python | 📅 2024-07-24] \[[Project](https://yumingj.github.io/projects/Text2Human.html)]
 
 **Self-Supervised Correlation Mining Network for Person Image Generation.**<br>
 *Zijian Wang, Xingqun Qi, Kun Yuan, Muyi Sun.*<br>
@@ -1422,7 +1508,7 @@ CVPR 2022. \[[PDF](https://arxiv.org/abs/2112.07200)] \[[Project](http://afruehs
 
 **Neural Texture Extraction and Distribution for Controllable Person Image Synthesis.**<br>
 *Yurui Ren, Xiaoqing Fan, Ge Li, Shan Liu, Thomas H. Li.*<br>
-CVPR 2022 (oral). \[[PDF](https://arxiv.org/abs/2203.10496)] \[[Code](https://github.com/RenYurui/Neural-Texture-Extraction-Distribution) ⭐ 218 | 🐛 12 | 🌐 Python | 📅 2022-07-14]
+CVPR 2022 (oral). \[[PDF](https://arxiv.org/abs/2203.10496)] \[[Code](https://github.com/RenYurui/Neural-Texture-Extraction-Distribution) ⭐ 217 | 🐛 12 | 🌐 Python | 📅 2022-07-14]
 
 **Exploring Dual-task Correlation for Pose Guided Person Image Generation.**<br>
 *Pengze Zhang, Lingxiao Yang, Jianhuang Lai, Xiaohua Xie.*<br>
@@ -1450,7 +1536,7 @@ IJCAI 2020. \[[PDF](https://arxiv.org/abs/2007.09077)] \[[Code](https://github.c
 
 ## Image-Based Virtual Try-On
 
-\[[Awesome Virtual Try-on (VTON)](https://github.com/minar09/awesome-virtual-try-on) ⭐ 3,236 | 🐛 6 | 📅 2026-12-02]
+\[[Awesome Virtual Try-on (VTON)](https://github.com/minar09/awesome-virtual-try-on) ⭐ 3,242 | 🐛 6 | 📅 2026-12-30]
 
 **FashionTex: Controllable Virtual Try-on with Text and Texture.**<br>
 *Anran Lin, Nanxuan Zhao, Shuliang Ning, Yuda Qiu, Baoyuan Wang, Xiaoguang Han.*<br>
@@ -1486,7 +1572,7 @@ CVPR 2022. \[[PDF](https://arxiv.org/abs/2203.15320)] \[[Project](https://awesom
 
 **CIT: Cloth Interactive Transformer for Virtual Try-On.**<br>
 *[Bin Ren](https://scholar.google.com/citations?user=Md9maLYAAAAJ\&hl=en), Hao Tang, Fanyang Meng, Runwei Ding, Ling Shao, Philip H.S. Torr, Nicu Sebe.*<br>
-CVPR 2022. \[[PDF](https://arxiv.org/abs/2104.05519)] \[[Code](https://github.com/Amazingren/CIT) ⭐ 54 | 🐛 5 | 🌐 Python | 📅 2021-06-05]
+CVPR 2022. \[[PDF](https://arxiv.org/abs/2104.05519)] \[[Code](https://github.com/Amazingren/CIT) ⭐ 53 | 🐛 5 | 🌐 Python | 📅 2021-06-05]
 
 **Weakly Supervised High-Fidelity Clothing Model Generation.**<br>
 *Ruili Feng, Cheng Ma, Chengji Shen, Xin Gao, Zhenjiang Liu, Xiaobo Li, Kairi Ou, Zhengjun Zha.*<br>
@@ -1526,7 +1612,7 @@ TOG 2021. \[[PDF](https://arxiv.org/abs/2101.02285)] \[[Project](https://tryonga
 
 **VOGUE: Try-On by StyleGAN Interpolation Optimization.**<br>
 *[Kathleen M Lewis](https://katiemlewis.github.io), [Srivatsan Varadharajan](https://www.linkedin.com/in/srivatsan-varadharajan-9a570818), [Ira Kemelmacher-Shlizerman](https://sites.google.com/view/irakemelmacher/home).*<br>
-CVPR 2021. \[[PDF](https://arxiv.org/abs/2101.02285)] \[[Project](https://vogue-try-on.github.io)] \[[Code](https://github.com/Charmve/VOGUE-Try-On) ⭐ 97 | 🐛 3 | 🌐 HTML | 📅 2024-05-27]
+CVPR 2021. \[[PDF](https://arxiv.org/abs/2101.02285)] \[[Project](https://vogue-try-on.github.io)] \[[Code](https://github.com/Charmve/VOGUE-Try-On) ⭐ 96 | 🐛 3 | 🌐 HTML | 📅 2024-05-27]
 
 **Dressing in Order: Recurrent Person Image Generation for Pose Transfer, Virtual Try-on and Outfit Editing.**<br>
 *Aiyu Cui, Daniel McKee, Svetlana Lazebnik.*<br>
@@ -1546,11 +1632,11 @@ CVPR 2021. \[[PDF](https://arxiv.org/pdf/2103.06902.pdf)] \[[Project](http://gvv
 
 **DCTON: Disentangled Cycle Consistency for Highly-realistic Virtual Try-On.**<br>
 *Chongjian Ge, Yibing Song, Yuying Ge, Han Yang, Wei Liu, and Ping Luo.*<br>
-CVPR 2021. \[[PDF](https://arxiv.org/abs/2103.09479)] \[[Code](https://github.com/ChongjianGE/DCTON) ⭐ 103 | 🐛 9 | 🌐 Python | 📅 2023-06-08]
+CVPR 2021. \[[PDF](https://arxiv.org/abs/2103.09479)] \[[Code](https://github.com/ChongjianGE/DCTON) ⭐ 102 | 🐛 9 | 🌐 Python | 📅 2023-06-08]
 
 **PF-AFN: Parser-Free Virtual Try-on via Distilling Appearance Flows.**<br>
 *Yuying Ge, Yibing Song, Ruimao Zhang, Chongjian Ge, Wei Liu, Ping Luo.*<br>
-CVPR 2021. \[[PDF](https://arxiv.org/abs/2103.04559)] \[[Code](https://github.com/geyuying/PF-AFN) ⭐ 558 | 🐛 63 | 🌐 Python | 📅 2021-10-09]
+CVPR 2021. \[[PDF](https://arxiv.org/abs/2103.04559)] \[[Code](https://github.com/geyuying/PF-AFN) ⭐ 557 | 🐛 63 | 🌐 Python | 📅 2021-10-09]
 
 **Template-Free Try-on Image Synthesis via Semantic-guided Optimization.**<br>
 *Chien-Lung Chou, Chieh-Yun Chen, Chia-Wei Hsieh, Hong-Han Shuai, Jiaying Liu, Wen-Huang Cheng.*<br>
@@ -1604,7 +1690,7 @@ ECCV 2018. \[[PDF](https://arxiv.org/abs/1807.07688)]
 
 **Structure-Aware Flow Generation for Human Body Reshaping.**<br>
 *[Jianqiang Ren](https://github.com/JianqiangRen), Yuan Yao, Biwen Lei, Miaomiao Cui, Xuansong Xie.*<br>
-CVPR 2022. \[[PDF](https://arxiv.org/abs/2203.04670)] \[[Code](https://github.com/JianqiangRen/FlowBasedBodyReshaping) ⭐ 184 | 🐛 6 | 🌐 Python | 📅 2023-04-01]
+CVPR 2022. \[[PDF](https://arxiv.org/abs/2203.04670)] \[[Code](https://github.com/JianqiangRen/FlowBasedBodyReshaping) ⭐ 183 | 🐛 6 | 🌐 Python | 📅 2023-04-01]
 
 **Real-Time Reshaping of Humans.**<br>
 *Michal Richter, Kiran Varanasi, Nils Hasler, Christian Theobalt.*<br>
@@ -1632,15 +1718,15 @@ CVPR 2020. \[[PDF](https://openaccess.thecvf.com/content_CVPR_2020/html/Zhang_Ge
 
 **GLAMR: Global Occlusion-Aware Human Mesh Recovery with Dynamic Cameras.**<br>
 *[Ye Yuan](https://www.ye-yuan.com), [Umar Iqbal](http://www.umariqbal.info), [Pavlo Molchanov](https://research.nvidia.com/person/pavlo-molchanov), [Kris Kitani](http://www.cs.cmu.edu/~kkitani), [Jan Kautz](https://jankautz.com).*<br>
-CVPR 2022 (Oral). \[[PDF](https://arxiv.org/abs/2112.01524)] \[[Project](https://nvlabs.github.io/GLAMR)] \[[Code](https://github.com/NVlabs/GLAMR) ⭐ 393 | 🐛 38 | 🌐 Python | 📅 2026-02-18]
+CVPR 2022 (Oral). \[[PDF](https://arxiv.org/abs/2112.01524)] \[[Project](https://nvlabs.github.io/GLAMR)] \[[Code](https://github.com/NVlabs/GLAMR) ⭐ 396 | 🐛 38 | 🌐 Python | 📅 2026-02-18]
 
 **Shapy: Accurate 3D Body Shape Regression Using Metric and Semantic Attributes.**<br>
 *Vasileios Choutas, Lea Muller, Chun-Hao P. Huang, Siyu Tang, Dimitrios Tzionas, Michael J. Black.*<br>
-CVPR 2022. \[[PDF](http://arxiv.org/abs/2206.07036)] \[[Project](https://shapy.is.tue.mpg.de)] \[[Code](https://github.com/muelea/shapy) ⭐ 391 | 🐛 41 | 🌐 Python | 📅 2024-02-17]
+CVPR 2022. \[[PDF](http://arxiv.org/abs/2206.07036)] \[[Project](https://shapy.is.tue.mpg.de)] \[[Code](https://github.com/muelea/shapy) ⭐ 395 | 🐛 41 | 🌐 Python | 📅 2024-02-17]
 
 **PoseScript: 3D Human Poses from Natural Language.**<br>
 *Ginger Delmas, Philippe Weinzaepfel, Thomas Lucas, Francesc Moreno-Noguer, Grégory Rogez.*<br>
-ECCV 2022. \[[PDF](http://arxiv.org/abs/2210.11795)] \[[Code](https://github.com/naver/posescript) ⭐ 215 | 🐛 0 | 🌐 Python | 📅 2025-02-13]
+ECCV 2022. \[[PDF](http://arxiv.org/abs/2210.11795)] \[[Code](https://github.com/naver/posescript) ⭐ 216 | 🐛 0 | 🌐 Python | 📅 2025-02-13]
 
 ### Human-Centric Perception
 
@@ -1666,8 +1752,8 @@ CVPR 2022. \[[PDF](https://arxiv.org/abs/2203.13815)] \[[Code](https://github.co
 
 ### Datasets
 
-* Fashion-MNIST. [\[Fashion-MNIST\]](https://github.com/zalandoresearch/fashion-mnist) ⭐ 12,910 | 🐛 35 | 🌐 Python | 📅 2022-06-13
-* DeepFashion2 Dataset. [\[Website\]](https://github.com/switchablenorms/DeepFashion2) ⭐ 2,651 | 🐛 60 | 🌐 Jupyter Notebook | 📅 2025-01-28
+* Fashion-MNIST. [\[Fashion-MNIST\]](https://github.com/zalandoresearch/fashion-mnist) ⭐ 12,925 | 🐛 35 | 🌐 Python | 📅 2022-06-13
+* DeepFashion2 Dataset. [\[Website\]](https://github.com/switchablenorms/DeepFashion2) ⭐ 2,656 | 🐛 60 | 🌐 Jupyter Notebook | 📅 2025-01-28
 * NTURGBD-Parsing-4K Dataset. \[[Website](https://github.com/hongfz16/HCMoCo) ⭐ 124 | 🐛 3 | 🌐 Python | 📅 2022-06-23]
 * WildAvatar (2024). [\[Website\]](https://arxiv.org/pdf/2407.02165)
 * Fashionpedia. [\[Website\]](https://fashionpedia.github.io/home/index.html)
@@ -1685,11 +1771,11 @@ arxiv 2025. \[[PDF](https://arxiv.org/abs/2503.12052)] \[[Project](https://human
 
 **DressCode: Autoregressively Sewing and Generating Garments from Text Guidance.**<br>
 *Kai He, Kaixin Yao, Qixuan Zhang, Jingyi Yu, Lingjie Liu, Lan Xu.*<br>
-SIGGRAPH 2024 (TOG). \[[PDF](https://arxiv.org/abs/2401.16465)] \[[Project](https://ihe-kaii.github.io/DressCode)] \[[Github](https://github.com/IHe-KaiI/DressCode) ⭐ 301 | 🐛 16 | 🌐 Python | 📅 2024-10-07]
+SIGGRAPH 2024 (TOG). \[[PDF](https://arxiv.org/abs/2401.16465)] \[[Project](https://ihe-kaii.github.io/DressCode)] \[[Github](https://github.com/IHe-KaiI/DressCode) ⭐ 304 | 🐛 16 | 🌐 Python | 📅 2024-10-07]
 
 **GarmentDreamer: 3DGS Guided Garment Synthesis with Diverse Geometry and Texture Details.**<br>
 *Boqian Li, Xuan Li, Ying Jiang, Tianyi Xie, Feng Gao, Huamin Wang, Yin Yang, Chenfanfu Jiang.*<br>
-3DV 2025. \[[PDF](https://arxiv.org/abs/2405.12420)] \[[Project](https://xuan-li.github.io/GarmentDreamerDemo)] \[[Github](https://github.com/boqian-li/GarmentDreamer) ⭐ 66 | 🐛 2 | 🌐 Python | 📅 2025-10-02]
+3DV 2025. \[[PDF](https://arxiv.org/abs/2405.12420)] \[[Project](https://xuan-li.github.io/GarmentDreamerDemo)] \[[Github](https://github.com/boqian-li/GarmentDreamer) ⭐ 68 | 🐛 2 | 🌐 Python | 📅 2025-10-02]
 
 **Knitting 4D Garment with Elasticity Controlled for Body Motion.**<br>
 *[Zishun Liu](https://github.com/zishun), Xingjian Han, Yuchen Zhang, Xiangjia Chen, Yukun Lai, Eugeni L. Doubrovski, Emily Whiting, Charlie C.L. Wang.*<br>
@@ -1719,11 +1805,13 @@ ICCV 2021. \[[PDF](https://arxiv.org/abs/2102.01690)]
 
 ## Dataset
 
-* `SMPL`. To download the [SMPL-X](https://smpl-x.is.tue.mpg.de), [SMPL+H](http://mano.is.tue.mpg.de) and SMPL ([Male and Female](http://smpl.is.tue.mpg.de), [Gender Neural Model](http://smplify.is.tue.mpg.de)) model, go to this project website and register to get access to the downloads section. \[[Code](https://github.com/vchoutas/smplx#loading-smpl-x-smplh-and-smpl) ⭐ 2,785 | 🐛 137 | 🌐 Python | 📅 2024-08-12]
+* `SMPL`. To download the [SMPL-X](https://smpl-x.is.tue.mpg.de), [SMPL+H](http://mano.is.tue.mpg.de) and SMPL ([Male and Female](http://smpl.is.tue.mpg.de), [Gender Neural Model](http://smplify.is.tue.mpg.de)) model, go to this project website and register to get access to the downloads section. \[[Code](https://github.com/vchoutas/smplx#loading-smpl-x-smplh-and-smpl) ⭐ 2,809 | 🐛 136 | 🌐 Python | 📅 2024-08-12]
 
-* `THUmanDataset`. [THUman](https://github.com/ZhengZerong/DeepHuman/tree/master/THUmanDataset) ⭐ 427 | 🐛 9 | 🌐 Python | 📅 2021-06-21 is a 3D real-world human model dataset containing approximately 7000 models.
+* `THUmanDataset`. [THUman](https://github.com/ZhengZerong/DeepHuman/tree/master/THUmanDataset) ⭐ 426 | 🐛 9 | 🌐 Python | 📅 2021-06-21 is a 3D real-world human model dataset containing approximately 7000 models.
 
 * `AGORA`. AGORA, proposed at CVPR 2021 [paper](https://openaccess.thecvf.com/content/CVPR2021/papers/Patel_AGORA_Avatars_in_Geography_Optimized_for_Regression_Analysis_CVPR_2021_paper.pdf), consists of 4240 scans spanning more than 350 unique subjects, all paired with SMPL-X fits.
+
+* `HSRD-100`. [HSRD-100](https://huggingface.co/datasets/digitalrealitylab/HSRD-100) contains 100 photogrammetry scans of 10 real people (10 poses each) with OBJ meshes in four levels of detail, 16K textures, source photos, RealityCapture data and per-person and per-pose metadata, released under CC BY 4.0.
 
 ## Applications
 
@@ -1735,4 +1823,4 @@ CVPR 2021. \[[PDF](https://openaccess.thecvf.com/content/CVPR2021/papers/Fieraru
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
